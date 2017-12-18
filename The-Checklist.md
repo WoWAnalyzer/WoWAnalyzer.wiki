@@ -71,6 +71,9 @@ I think if you make a full checklist concept before starting with anything else 
 
 > The Holy Paladin implementation will be kept up-to-date with the latest changes so is a good place to copy things from.
 
+![create-checklist](https://user-images.githubusercontent.com/4565223/34108258-b4efd2d4-e3ff-11e7-8efc-c41aebf84eab.gif)
+> A GIF of this step.
+
 Make yourself a Checklist skeleton by creating a new class that extends the core Checklist class;
 
 ```jsx
@@ -110,10 +113,6 @@ Next scroll down to `specModules` and add the following code inside this array:
 ```
 
 This will enable the Checklist module in your spec analyzer.
-
-### GIF
-
-![create-checklist](https://user-images.githubusercontent.com/4565223/34108258-b4efd2d4-e3ff-11e7-8efc-c41aebf84eab.gif)
 
 ## Creating a Rule
 
