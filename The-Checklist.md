@@ -109,23 +109,30 @@ To add a *cast efficiency* based rule add the following code inside the `rules` 
 ```jsx
     // This creates a new Rule. The Rule class takes an object of properties that will be set in the instance we're creating by the constructor.
     new Rule({
-      // The name of the Rule as you want it to appear in the Checklist. You can also make this a React node if you want to use `SpellLink` or other JSX (HTML), in that case wrap the contents with the <Wrapper> component.
+      // The name of the Rule as you want it to appear in the Checklist. You can also make this a React node if you want to use `SpellLink` or other 
+      // The name of the Rule as you want it to appear in the Checklist.
+      // You can also make this a React node if you want to use `SpellLink` or other JSX (HTML), in that case wrap the contents with the <Wrapper> component.
       name: 'Use core spells as often as possible',
-      // The description that is shown when the Rule is expanded. Avoid making too many things a URL. Including a link to a guide that goes into further detail is recommended.
+      // The description that is shown when the Rule is expanded. 
+      // Avoid making too many things a URL. Including a link to a guide that goes into further detail is recommended.
       description: (
         <Wrapper>
           Spells such as <SpellLink id={SPELLS.HOLY_SHOCK_CAST.id} icon />, <SpellLink id={SPELLS.LIGHT_OF_DAWN_CAST.id} icon /> and <SpellLink id={SPELLS.JUDGMENT_CAST.id} icon /> (with <SpellLink id={SPELLS.JUDGMENT_OF_LIGHT_HEAL.id} icon />) are your most efficient spells available. Try to cast them as much as possible without overhealing. <dfn data-tip="When you're not bringing too many healers.">On Mythic*</dfn> you can often still cast these spells more even if you were overhealing by casting it quicker when it comes off cooldown and improving your target selection. <a href="https://www.wowhead.com/holy-paladin-rotation-guide#gameplay-and-priority-list" target="_blank" rel="noopener noreferrer">More info.</a>
         </Wrapper>
       ),
-      // The list of requirements for the Rule. Since it's a method you can run any code in here you want, but please try to keep is as simple as possible.
+      // The list of requirements for the Rule.
       requirements: () => {
+        // Since this is a method you can run any code in here you want, but please try to keep is as simple as possible.
         const combatant = this.combatants.selected;
-        return [
+        return [ // Define all the requirements you want to check here.
+          // We use the `GenericCastEfficiencyRequirement` convenience class here to take care of the Requirement naming and check. You can override any properties of the Requirement class as you desire, but generally you should only need the `spell` and occasionally `when` properties.
           new GenericCastEfficiencyRequirement({
+            // The spell definition, as defined in the `SPELLS` files
             spell: SPELLS.HOLY_SHOCK_CAST,
           }),
           new GenericCastEfficiencyRequirement({
             spell: SPELLS.BESTOW_FAITH_TALENT,
+            // If a spell is only active with a talent, use the `when` property to toggle it on or off
             when: combatant.hasTalent(SPELLS.BESTOW_FAITH_TALENT.id),
           }),
         ];
@@ -133,4 +140,21 @@ To add a *cast efficiency* based rule add the following code inside the `rules` 
     }),
 ```
 
-This 
+While it is not visible here, the implementation of `GenericCastEfficiencyRequirement` requires `CastEfficiency` as a dependency. You can add this by importing the CastEfficiency class by adding this to the top of your file:
+
+```jsx
+import CastEfficiency from 'Parser/Core/Modules/CastEfficiency';
+```
+
+And adding this to your `dependencies` object:
+```jsx
+    castEfficiency: CastEfficiency,
+```
+Making it:
+```jsx
+  static dependencies = {
+    castEfficiency: CastEfficiency,
+  };
+```
+
+Once you have done this, this Rule was added successfully. Don't forget to configure it to include spells for your spec instead of the examples we have shown above.
