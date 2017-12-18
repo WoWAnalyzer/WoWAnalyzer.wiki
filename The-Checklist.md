@@ -111,6 +111,10 @@ Next scroll down to `specModules` and add the following code inside this array:
 
 This will enable the Checklist module in your spec analyzer.
 
+### GIF
+
+![create-checklist](https://user-images.githubusercontent.com/4565223/34108258-b4efd2d4-e3ff-11e7-8efc-c41aebf84eab.gif)
+
 ## Creating a Rule
 
 Most specs will have at least these 3 types of rules: *cast efficiency*, *downtime* and *always be prepared*.
