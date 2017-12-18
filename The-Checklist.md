@@ -98,6 +98,19 @@ export default Checklist;
 
 The Checklist has one unique property: `rules`. This will contain a list of all the rules you wish to include in your checklist. The `dependencies` property is part of all modules which should include all other modules you need data from.
 
+Save this file in your spec's folder, the recommended location would be `YourClass/YourSpec/Modules/Features/Checklist.js`. As with every module you will need to connect it in the `CombatLogParser`, open your `CombatLogParser` in `YourClass/YourSpec/CombatLogParser.js` and add the following import at the top of the file:
+
+```jsx
+import Checklist from './Modules/Features/Checklist';
+```
+
+Next scroll down to `specModules` and add the following code inside this array:
+```jsx
+    checklist: Checklist,
+```
+
+This will enable the Checklist module in your spec analyzer.
+
 ## Creating a Rule
 
 Most specs will have at least these 3 types of rules: *cast efficiency*, *downtime* and *always be prepared*.
