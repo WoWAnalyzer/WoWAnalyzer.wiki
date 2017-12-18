@@ -10,7 +10,7 @@ The *requirement* settings are based around suggestion thresholds.
 
 # Before you start
 
-Please [make an issue](https://github.com/WoWAnalyzer/WoWAnalyzer/issues/new) in the issue tracker to track your progress and discussion about the checklist. Try to post comments in this issue as you make any progress so interested parties can give early feedback.
+To track your progress and encourage discussion about your checklist it is recommended to [make an issue](https://github.com/WoWAnalyzer/WoWAnalyzer/issues/new) in the issue tracker. Try to post comments in this issue as you make any progress so interested parties can give early feedback.
 
 # Preparing a new checklist
 
@@ -76,6 +76,12 @@ Make yourself a Checklist skeleton by creating a new class that extends the core
 ```jsx
 import React from 'react';
 
+import Wrapper from 'common/Wrapper';
+import SPELLS from 'common/SPELLS';
+import ITEMS from 'common/ITEMS';
+import SpellLink from 'common/SpellLink';
+import ItemLink from 'common/ItemLink';
+
 import CoreChecklist, { Rule, Requirement, GenericCastEfficiencyRequirement } from 'Parser/Core/Modules/Features/Checklist';
 
 class Checklist extends CoreChecklist {
@@ -89,4 +95,8 @@ class Checklist extends CoreChecklist {
 export default Checklist;
 ```
 > This has a few unused imports that you'll likely need later, you can ignore the *eslint* warnings for now.
+
+The Checklist has one unique property: `rules`. This will contain a list of all the rules you wish to include in your checklist. The `dependencies` property is part of all modules which should include all other modules you need data from.
+
+## Creating a Rule
 
