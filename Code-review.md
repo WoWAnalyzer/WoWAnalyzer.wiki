@@ -2,7 +2,9 @@ Wohoo! You made your Pull Request! 🎉 Awesome work so far. Here are some tips 
 
 > This isn't required reading material. We don't mind giving you feedback on your PR. Please excuse us if we're blunt, it's hard to do code reviews nicely.
 
-Our primary focus during reviews will be on if something is incomplete, wrong or inaccurate, may be broken or may get broken in the future. While we may point out code style issues they will not prevent your PR from being merged unless they're significant or touching other parts of the project.
+Our primary focus during a review is to catch any mistakes to prevent bugs, and to ensure your contributions can be maintained by someone else and do not break easily. While we may point out code style issues they will not prevent your PR from being merged unless they're significant or touching other parts of the project.
+
+**It is important to us that the time between creating your PR and publishing the changes in production is minimal.** Please contact an admin in the WoWAnalyzer Discord if you think this is taking unnecessarily long.
 
 # Travis
 
