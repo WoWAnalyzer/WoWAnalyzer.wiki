@@ -39,7 +39,7 @@ The guidelines are written in *do*s and *don't*s to be concise and clear, but mo
 
 ### Technical guidelines
 
-- Please **do** try to be consistent with other specs. If another spec solves the same problem you should seriously consider solving it the same way.
+- Please **do** try to be consistent with other specs. If another spec solves the same problem you should seriously consider solving it the same way. If you think it should be solved differently, please discuss it.
 - Please **don't** copy-paste easily sharable code (e.g. functions). Move them to `common` or `Parser/Core`.
 - Please **don't** use [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation) or variants on this.
 - Please **do** give *all* your variables a proper name.
@@ -50,3 +50,4 @@ The guidelines are written in *do*s and *don't*s to be concise and clear, but mo
 - Please **do** use relative paths within your namespace, e.g. within your spec folder.
 - Please **don't** keep `console.log`s enabled in your code.
 - Please **don't** nest if-statements. Instead do a single if-statement per check and just return early.
+- Please *do** use curly brackets for all blocks such as if-statements.
