@@ -1,5 +1,3 @@
-# Making a module
-
 The easiest things to contribute are specific modules for statistics such as from spells, traits or items. Go through the Parser directory to see how everything is set up. Once you've decided what you want to add, make a new file in the right directory. Here's a template you can use:
 
 ```js
