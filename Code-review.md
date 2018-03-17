@@ -50,4 +50,5 @@ The guidelines are written in *do*s and *don't*s to be concise and clear, but mo
 - Please **do** use relative paths within your namespace, e.g. within your spec folder.
 - Please **don't** keep `console.log`s enabled in your code.
 - Please **don't** nest if-statements. Instead do a single if-statement per check and just return early.
-- Please *do** use curly brackets for all blocks such as if-statements.
+- Please **do** use curly brackets for all blocks such as if-statements.
+- Please **don't** use increment (`++`) or decrement (`--`). Instead use `+=1` or `-=1`.
