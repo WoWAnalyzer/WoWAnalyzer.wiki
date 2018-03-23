@@ -29,6 +29,9 @@ The name of the category to place this spell in, you should usually use the `Abi
 ### `cooldown` : `number|func`
 The cooldown of a spell at the time of the call. If the cooldown is always static this should be a number, otherwise this should be a function. Parameters provided: `hastePercentage`, `selectedCombatant`
 
+### `charges` : `number`
+The amount of charges the spell has by default. Reminder: only 1 charge will recharge at a time, so a spell having multiple charges will only have the amount of charges as extra possible casts during a fight.
+
 ### `isOnGCD` : `bool` (default `false`)
 Whether the spell is on the GCD. You should set this to `true` for all spells that are on the GCD so the GCD is shown properly in the timeline and the AlwaysBeCasting module can calculate a correct downtime/active time.
 
