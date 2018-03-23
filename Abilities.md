@@ -85,3 +85,38 @@ It might also help to open the timeline and look at the specific timeline. Hover
 
 If you still don't know what the cause for the cooldown inaccuracy is you can click the spell to open the Wowhead page. See the *Modified by* tab for most spells that affected the spell in one way shape or form. Go over all icons to read the effects. This list usually doesn't include cooldown reductions triggered by other spells, so you might also have to go over the artifact traits in-game and check your spellbook.
 
+## A note about random cooldown reductions/resets
+
+The combat log does not have any events for cooldown reductions or resets, so unfortunately effects like [Convergence of Fates](www.wowhead.com/item=140806/convergence-of-fates) can not be accounted for very well. To fix errors triggered by spells affected by this, we recommend adding a SpellUsable module to your spec like the following:
+
+```jsx
+import SPELLS from 'common/SPELLS';
+import ITEMS from 'common/ITEMS';
+import CoreSpellUsable from 'Parser/Core/Modules/SpellUsable';
+import Combatants from 'Parser/Core/Modules/Combatants';
+
+class SpellUsable extends CoreSpellUsable {
+  static dependencies = {
+    ...CoreSpellUsable.dependencies,
+    combatants: Combatants,
+  };
+
+  hasConvergenceOfFates = false;
+  on_initialized() {
+    this.hasConvergenceOfFates = this.combatants.selected.hasTrinket(ITEMS.CONVERGENCE_OF_FATES.id);
+  }
+
+  beginCooldown(spellId, ...args) {
+    if (this.hasConvergenceOfFates && spellId === SPELLS.BATTLE_CRY.id) {
+      if (this.isOnCooldown(spellId)) {
+        this.endCooldown(spellId);
+      }
+    }
+
+    super.beginCooldown(spellId, ...args);
+  }
+}
+
+export default SpellUsable;
+
+```
