@@ -1,0 +1,1 @@
+[Want to know more? Just ask on Discord and we'll help you out!](https://wowanalyzer.com/discord)
