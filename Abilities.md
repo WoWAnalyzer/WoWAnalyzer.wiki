@@ -120,3 +120,5 @@ class SpellUsable extends CoreSpellUsable {
 export default SpellUsable;
 
 ```
+
+**Warning**: This will result in questionable accuracy for the affected spell since the cooldown might have ended much earlier. It might be better to instead unset the cooldown of affected spells if the player has Convergence of Fates equipped and mention it in the spec description.
