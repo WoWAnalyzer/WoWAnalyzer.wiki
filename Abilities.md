@@ -83,3 +83,5 @@ The error message explains what might be going on. By looking at the cooldown re
 
 It might also help to open the timeline and look at the specific timeline. Hover the ability to see the cooldown shows in-game, and the cooldown bars to see the adjusted estimated cooldown (it won't be the actual in-game value so long as it is misconfigured).
 
+If you still don't know what the cause for the cooldown inaccuracy is you can click the spell to open the Wowhead page. See the *Modified by* tab for most spells that affected the spell in one way shape or form. Go over all icons to read the effects. This list usually doesn't include cooldown reductions triggered by other spells, so you might also have to go over the artifact traits in-game and check your spellbook.
+
