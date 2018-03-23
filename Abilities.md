@@ -45,21 +45,21 @@ Whether the spell is enabled (available to the player). This should only be used
 ### `castEfficiency` : `object`
 This takes another config property in which you can configure cast efficiency specific settings such as:
 
-#### `suggestion` : `bool` (default `false`)
+#### `castEfficiency`.`suggestion` : `bool` (default `false`)
 If this is set to `true`, this spell will trigger a Cast Efficiency suggestion when the efficiency is below the set threshold (with one of the props below, or the default 80%).
-#### `recommendedEfficiency` : `number` (default `0.8`)
+#### `castEfficiency`.`recommendedEfficiency` : `number` (default `0.8`)
 The custom recommended cast efficiency. Default is 80% (0.8).
-#### `averageIssueEfficiency` : `number` (default `recommendedEfficiency - 0.05`)
+#### `castEfficiency`.`averageIssueEfficiency` : `number` (default `recommendedEfficiency - 0.05`)
 Should only be set if you really want to configure this manually. By default this is 5% below the recommend efficiency.
-#### `majorIssueEfficiency` : `number` (default `recommendedEfficiency - 0.15`)
+#### `castEfficiency`.`majorIssueEfficiency` : `number` (default `recommendedEfficiency - 0.15`)
 Should only be set if you really want to configure this manually. By default this is 15% below the recommend efficiency.
-#### `extraSuggestion` : `string|node`
+#### `castEfficiency`.`extraSuggestion` : `string|node`
 Extra suggestion text for after the Cast Efficiency suggestion. Use this for example to explain why casting the spell more often is important.
-#### `importance` : `string`
+#### `castEfficiency`.`importance` : `string`
 If set, the suggestion will get this static importance value. Use this `ISSUE_IMPORTANCE` enum from `Parser/Core/ISSUE_IMPORTANCE` for this. An example usage of this would be to set the importance of defensive spells to *minor*.
-#### `casts` : `func`
+#### `castEfficiency`.`casts` : `func`
 **DEPRECATED** A function to get the amount of casts done of a spell. Parameters provided: `castCount`, `parser`
-#### `maxCasts` : `func`
+#### `castEfficiency`.`maxCasts` : `func`
 **DEPRECATED** A function to get the max amount of casts for a spell. Parameters provided: `cooldown`, `fightDuration`, `getAbility`, `parser`
 
 ### `isUndetectable` : `bool` (default `false`)
