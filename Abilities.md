@@ -75,9 +75,11 @@ To help you figure out the issue, we print console messages whenever an issue oc
 > 03:33.857 SpellUsable Battle Cry 1719 was cast while already marked as on cooldown. It probably either has multiple charges, can be reset early, cooldown can be reduced, the configured CD is invalid, the Haste is too low, the combatlog records multiple casts per player cast (e.g. ticks of a channel) or this is a latency issue. fight time: 213857 time passed: 32952 cooldown remaining: 17048 expectedDuration: 50000
 
 The error message explains what might be going on. By looking at the cooldown remaining you can usually make a good guess as to the cause:
-- if the cooldown remaining is <200ms and it doesn't happen very often it's either lag (and you can't fix it)
-- if the cooldown remaining is <200ms very regularly or 200ms-500ms irregularly, it may be a missing Haste buff
+- if the cooldown remaining is <150ms and it doesn't happen very often it might be lag (and you can't fix it)
+- if the cooldown remaining is <200ms regularly or 200ms-500ms irregularly/grouped together, it may be a missing Haste buff
 - if the cooldown remaining is large, it's usually a misconfigured `cooldown` duration or the spell has multiple charges but wasn't configured as having any. Another cause might be that the spell cooldown is reduced by other spell interactions, or reset completely.
+
+The recommended approach to fixing it is to check if all your spec specific Haste buffs are accounted for in the [`StatTracker`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/src/Parser/Core/Modules/StatTracker.js#L36) and [`Haste`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/src/Parser/Core/Modules/Haste.js#L21) modules. Don't forget traits, tier sets and other items. If all that's ok make sure the configured cooldown durations and available charges are right, and that the spells don't have some sort of cooldown reduction.
 
 It might also help to open the timeline and look at the specific timeline. Hover the ability to see the cooldown shows in-game, and the cooldown bars to see the adjusted estimated cooldown (it won't be the actual in-game value so long as it is misconfigured).
 
