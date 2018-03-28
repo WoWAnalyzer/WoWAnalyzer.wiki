@@ -113,7 +113,7 @@ If you're curious what GitHub name links to who on Discord see [contributor-name
 <table align="center">
   <tr>
     <td align="center" width="100"><img src="https://cdn1.iconfinder.com/data/icons/CrystalClear/48x48/apps/important.png" alt="Important"></td>
-    <td>Please make small Pull Requests. One pull request per feature is preferred, which generally means 1 PR per module. Larger PRs may take a longer time to be reviewed and merged.</td>
+    <td>Please make small Pull Requests. One pull request per feature is preferred, which generally means 1 module per PR. Larger PRs may take a longer time to be reviewed and merged.</td>
   </tr>
 </table>
 
