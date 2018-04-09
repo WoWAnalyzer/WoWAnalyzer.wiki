@@ -4,7 +4,7 @@ The following events are available:
 * `cast` triggered when an actor successfully completes a cast. *Can also be triggered by procs and other weird things, even boss mechanics sometimes show up as player casts.*
 * `miss` triggered when an actor misses
 * `damage` triggered by any kind of damage event, either by players or enemies.
-* `heal` triggered by healing done. This can have an `absorbed` property that is used for healing absorbs (e.g. Misery on Varimathras). This is NOT used for absorbs such as Power Word: Shield.
+* `heal` triggered by healing done. This can have an `absorbed` property that is used for healing absorbed by debuffs (e.g. Misery on Varimathras). This is NOT used for absorbs such as Power Word: Shield.
 * `absorbed` triggered by absorb healing (e.g. Power Word: Shield).
 * `healabsorbed` triggered by healing being absorbed on the target (e.g. Misery on Varimathras).
 * `applybuff` triggered when a buff is applied.
