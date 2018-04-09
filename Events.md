@@ -1,12 +1,12 @@
 The following events are available:
 
-* `begincast` triggered when player starts casting any **channeled** spell
-* `cast` triggered when something was successfully cast. *Can also be triggered by procs and other weird things, even boss mechanics sometimes show up as player casts.*
-* `miss`
-* `damage` triggered by any kind of damage event, either by players or ennemies.
-* `heal` triggered by healing done. This can have an `abosrbed` property that is used for healing absorbs (a debuff that consumes a certain amount of healing, like the Time debuff on Chronomatic Anomaly). This is NOT used for absorbs such as Power Word: Shield.
-* `absorbed` triggered by absorb healing, like from Power Word: Shield.
-* `healabsorbed` ???
+* `begincast` triggered when an actor starts casting any **channeled** spell.
+* `cast` triggered when an actor successfully completes a cast. *Can also be triggered by procs and other weird things, even boss mechanics sometimes show up as player casts.*
+* `miss` triggered when an actor misses
+* `damage` triggered by any kind of damage event, either by players or enemies.
+* `heal` triggered by healing done. This can have an `absorbed` property that is used for healing absorbs (e.g. Misery on Varimathras). This is NOT used for absorbs such as Power Word: Shield.
+* `absorbed` triggered by absorb healing (e.g. Power Word: Shield).
+* `healabsorbed` triggered by healing being absorbed on the target (e.g. Misery on Varimathras).
 * `applybuff` triggered when a buff is applied.
 * `applydebuff` triggered when a debuff is applied.
 * `applybuffstack` triggered when a buff stack is gained.
@@ -19,16 +19,16 @@ The following events are available:
 * `removedebuffstack` triggered when a debuff stack is removed.
 * `summon` ???
 * `create` ???
-* `death` probably triggered by deaths...
+* `death` triggered when an actor dies.
 * `destroy` ???
 * `extraattacks` ???
 * `aurabroken` ???
-* `dispel` ???
-* `interrupt` ???
+* `dispel` triggered when a buff or debuff is dispelled.
+* `interrupt` triggered when an actor is interrupted.
 * `steal` ???
 * `leech` ???
-* `energize` triggered when a buff gives mana (e.g. Blessing of Wisdom).
-* `drain` triggered when an effect drains resources (e.g. the extra Energy spend for Ferocious Bite)
+* `energize` triggered when an effect gives resources (e.g. Blessing of Wisdom mana regeneration).
+* `drain` triggered when an effect drains resources (e.g. the extra Energy spent for Ferocious Bite).
 * `resurrect` ???
 * `encounterstart` never triggered as we filter by selected player's actor id and this has no actor id. Use `on_initialized()` instead.
 * `encounterend` never triggered as we filter by selected player's actor id and this has no actor id. Use `on_finished()` instead.
