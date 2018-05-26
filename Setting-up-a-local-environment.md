@@ -33,7 +33,9 @@ To get the code running on your computer you will need a few things. You might a
 
  * run this command: `npm start`
 
-Your command window should now start compiling the application and if all went well open a browser tab to http://localhost:3000/ with everything running :)
+Your command window should now start compiling the application and if all went well open a browser tab to http://localhost:3000/ with everything running 😄
+
+If you change any code and save the file, your browser will automatically refresh the page with your changes applied. Keep an eye on the console window for issues.
 
 <table align="center">
   <tr>
