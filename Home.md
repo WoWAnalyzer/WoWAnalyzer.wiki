@@ -1,12 +1,28 @@
 # Contributing
 
+## Introduction
+
 <img align="right" src="http://i.imgur.com/k8NZMmV.gif">
 
-Hey, welcome! Awesome you're interested in helping out! This should help get you started.
+Hey, welcome! Thank you for considering contributing. Amazing people like you make the open source community great! 😊
+
+There are various ways you can contribute, not just by writing code. We are thrilled to receive any type of contribution include the following:
+
+* **Spreading the word**: blogging, tweeting, making videos, creating tutorials or talking about WoWAnalyzer in any other way. We'd love to see what people say about the project, so please drop us a link on Discord!
+* **Community**: be a part of the WoWAnalyzer community by participating on the WoWAnalyzer Discord.
+* **QA**: file bug reports, investigate issues, find behavior of spells in-game, suggest solutions, ... Even if you can't write code, commenting on them, showing that you care about a given issue matters. It helps us triage them.
+* **Code**: take a look at the open issues, or add something you think is missing. Improve the analysis of your favorite spec, or add a site-wide feature.
+* **User experience**: point out weak points, suggest improvements.
+* **Design**: suggest a new layout, or (re)design aN UI feature.
+* **Money**: we welcome financial contributions on [Patreon](https://www.patreon.com/wowanalyzer) to go toward servers, (development) tooling and to be distributed later or [BountySource](https://www.bountysource.com/teams/wowanalyzer/issues?tracker_ids=53672835) to put a bounty on specific features.
 
 If you have any questions the WoWAnalyzer Discord is the place to ask: https://wowanalyzer.com/discord
 
-# Installing
+## Your First Contribution
+
+Working on your first Pull Request? You can learn how from this *free* series, [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github).
+
+## Contributing code: Setting up a local environment
 
 Installation instructions can be found [here](2.-Installing). It's a one-time thing and pretty quick.
 
