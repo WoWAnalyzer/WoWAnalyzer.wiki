@@ -16,6 +16,7 @@ Renders a statistic box like this:
 
 ![image](https://user-images.githubusercontent.com/4565223/34463567-51882456-ee60-11e7-8659-3c40fe744ab4.png)
 
+* The box is rendered by the `StatisticBox` *component*, it takes properties to configure how it should be rendered;
 * The icon is rendered by the `SpellIcon` *component* to which we passed the [Aura of Mercy](http://www.wowhead.com/spell=183415/aura-of-mercy) spell id that we have defined in one of the `SPELLS` objects. The `SpellIcon` component takes care of finding the correct icon for the spell, showing the image and making it clickable.
 * The value is a template literal like we showed earlier, with a formatter to make the number human readable.
 * The label is a plain string.
