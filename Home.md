@@ -26,9 +26,9 @@ Working on your first Pull Request? You can learn how from this *free* series, [
 
 Installation instructions can be found [here](2.-Installing). It's a one-time thing and pretty quick.
 
-# About the project
+## About the programming language
 
-We use a modern version of JavaScript (JS) called **EcmaScript 6** (ES6). This has a lot of neat new features that help a lot. We also use a very popular library called [**React**](https://reactjs.org) for rendering things in the browser, the main thing you'll see because of this is **JSX** throughout the codebase. This is *XML-like code* directly in JavaScript. The final thing worth mentioning is that we have our own framework in place to make analysis as easy as possible.
+We use a modern version of JavaScript (JS) called **EcmaScript 6** (ES6). This has a lot of neat new features. We also use a very popular library called [**React**](https://reactjs.org) for rendering things in the browser, the main thing you'll see because of this is **JSX** throughout the codebase. This is *XML-like code* directly in JavaScript. The final thing worth mentioning is that we have our own framework in place to make analysis as easy as possible.
 
 Trying to get familiar with all of this at once might be overwhelming, but you don’t need to know the finer details of how all of this works to get started (it will help for more advanced contributions though). 
 
@@ -57,7 +57,7 @@ The final part of the project is our own framework. We have written a lot of cla
 More info about modern JS: https://github.com/getify/You-Dont-Know-JS
 More info about React: https://reactjs.org
 
-# Quick start
+## The WoWAnalyzer framework
 
 We're using *EcmaScript 6* for code, this is a modern version of JavaScript. Code is transpiled from ES6 to JS with the `npm start` command whenever you make changes to anything, and the browser then automatically refreshes. This usually takes 1 to 3 seconds. If you want to know more about the DevOps for the front-end see the [Create React App readme](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/cra-README.md).
 
