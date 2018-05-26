@@ -11,16 +11,16 @@ You need the following software:
 To get the code running on your computer you will need a few things. You might already have a bunch of things, feel free to skip ahead.
 
 1. [**Make a *fork* of the repo**](https://help.github.com/articles/fork-a-repo/); this is your own public copy on GitHub for you to work in before sharing it.
-3. Clone your fork to your computer.
-5. Open a command window to the cloned repo.
-6. Run this command: `npm install`, this will take a minute the first time.
-7. Meanwhile:
+2. **Clone your fork to your computer.** Open your fork on GitHub, click the green "Clone of download" button, and copy the HTTPS link (or SSH if you have that setup). Then run `git clone <paste link>`
+3. Open a command window to the cloned repo.
+4. Run this command: `npm install`, this will take a minute the first time.
+5. Meanwhile:
     1. Go to project root
-    2. Copy `.env.local.example` in the same directory
+    2. Copy the `.env.local.example` file in the same directory
     3. Name it `.env.local`
     4. Go to https://www.warcraftlogs.com/accounts/changeuser to get your WCL API key (at the bottom)
     5. Open `.env.local` with your IDE and replace `INSERT_YOUR_OWN_API_KEY_HERE` in `.env.local` with your _public_ API key
-8. You're done once `npm install` finishes.
+6. You're done installing once `npm install` finishes.
 
 <table align="center">
   <tr>
