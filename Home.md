@@ -14,7 +14,7 @@ There are various ways you can contribute, not just by writing code. We are thri
 * **Code**: take a look at the open issues, or add something you think is missing. Improve the analysis of your favorite spec, or add a site-wide feature.
 * **User experience**: point out weak points, suggest improvements.
 * **Design**: suggest a new layout, or (re)design aN UI feature.
-* **Money**: we welcome financial contributions on [Patreon](https://www.patreon.com/wowanalyzer) to go toward servers, (development) tooling and to be distributed later or [BountySource](https://www.bountysource.com/teams/wowanalyzer/issues?tracker_ids=53672835) to put a bounty on specific features.
+* **Money**: we welcome financial contributions on [Patreon](https://www.patreon.com/wowanalyzer) to go toward servers, (development) tooling and to be distributed later or [BountySource](https://www.bountysource.com/teams/wowanalyzer/issues?tracker_ids=53672835) to put a bounty on specific features that you'd like to see (anyone who implements it gets the bounty).
 
 If you have any questions the WoWAnalyzer Discord is the place to ask: https://wowanalyzer.com/discord
 
