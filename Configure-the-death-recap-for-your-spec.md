@@ -16,4 +16,4 @@ While it's possible to omit the `buffSpellId` for cooldowns that share their spe
 
 - The second way is for buffs that are shared across different specs or are provided by items or bosses (such as Concordance of the Legionfall for tanks).  
 It's also a way to add buffs that are not directly tied to spells (such as Painbringer (an artifact trait).  
-Simply add a new entry in the `DEFENSIVE_BUFFS`-file and the death recap will show them if the buff was up.
+Simply add a new entry in the `common/DEFENSIVE_BUFFS`-file and the death recap will show them if the buff was up.
