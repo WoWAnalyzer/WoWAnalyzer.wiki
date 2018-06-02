@@ -21,7 +21,7 @@ Each entry of the spellbook array must be an config object for a new `Ability` i
 **Options:**
 
 ### `spell` : `object|array` (**required**)
-This is usually a spell object from the `SPELLS` import, but may also be an array in case the spell has multiple spell ids.
+This is usually **a spell object** from the `SPELLS` import, but may also be an array in case the spell has multiple spell ids. This can NOT be an id.
 
 ### `category` : `string` (**required**)
 The name of the category to place this spell in, you should usually use the `Abilities.SPELL_CATEGORIES` enum for these values.
