@@ -12,7 +12,7 @@ Every spec has an abilities configuration. This is a class the extends the `Abil
 
 The `spellbook` method gets called **once** on initialization and is then stored in an array for the rest of the analysis. Like in methods of other modules you have full access to other modules through the dependency injection system or the `CombatLogParser`. Generally you'll only need info about the combatant from `this.combatants.selected`.
 
-This method should return an array of all available spells. Each entry of the array must be the configuration for an [Ability](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/src/Parser/Core/Modules/Ability.js) object.
+This method should return an array of all available spells. Each entry of the array must be an options object for the [Ability](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/src/Parser/Core/Modules/Ability.js) class.
 
 ## `Ability` config options
 
