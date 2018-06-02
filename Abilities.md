@@ -62,6 +62,9 @@ If set, the suggestion will get this static importance value. Use this `ISSUE_IM
 #### `castEfficiency`.`maxCasts` : `func`
 **DEPRECATED** A function to get the max amount of casts for a spell. Parameters provided: `cooldown`, `fightDuration`, `getAbility`, `parser`
 
+### `isDefensive` : `bool` (default `false`)
+Whether the spell should be shown as a defensive at some places. The *death log* module uses this property to determine if the spell should be shown for death events and whether it was on cooldown or available.
+
 ### `isUndetectable` : `bool` (default `false`)
 Whether having access to the spell is undetectable in the combat log. This makes it so the spell is hidden when there are 0 casts in the fight. This should only be used for spells that can't be detected if a player has access to them, like racials.
 
