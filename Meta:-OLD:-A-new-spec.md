@@ -276,4 +276,4 @@ See [CONTRIBUTING.md](README.md#sharing-your-changes).
 
 # Suggestions
 
-[Suggestions](/wiki/Meta:-Suggestions)
+[Suggestions](wiki/Meta:-Suggestions)
