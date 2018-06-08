@@ -36,6 +36,26 @@ If you're new to ES6, React or JSX, the [About the programming language](wiki/Me
 
 If you want to read more documentation you can learn more about our framework on the [The WoWAnalyzer framework](wiki/Meta:-The-WoWAnalyzer-framework) page. Alternatively you can go through the existing source with "find in files" and learn by examples, or talk to us on Discord for shortcuts to what you want to do.
 
+### Spec specific work
+
+You don't need to to do anything special to add something for a spec. The real issue preventing specs from being developed is that in order to add a spec, you need to have the following 3 properties:
+1. Know the spec well enough to actually create something useful
+2. Know how to program well enough to implement the analysis
+3. Have the time and motivation to actually do it
+
+We have worked hard to provide you with many tools to make step 2 as easy as possible. Things such as calculating the downtime (Always Be Casting) and Cast Efficiency have been worked out so that it's a matter of only a few lines of configuration code to get them to work, but more advanced analysis such as the gains from a spec's specific mastery usually require custom code. But you don't worry about that yet; start small.
+
+If you're looking for something to add to your spec you can check the issue list or check if your spec needs anything of the following:
+* Add something that can not be analyzed yet that people are interested in (e.g. the value of your mastery)
+* Add suggestions for common issues
+    * Look at what other people look for when analyzing logs, and copy that analysis into the analyzer with appropriate suggestions
+* Tune suggestion thresholds to give better advice (on-going)
+* Add modules for trait performance
+* Configure the cooldown tracker
+* Fix issues with the GCD and cooldowns for the timeline (see your browser's console)
+
+The most useful things to do are to add information that isn't yet easily available and to fine-tune the suggestions so that they give the best possible recommendations to people.
+
 # Editing
 
 Make a feature branch `git checkout -b my-new-feature`. Start small. Try changing something to see things change (your browser should refresh automatically after automatically recompiling). If you verified everything is working, you're ready to go to the real stuff.
