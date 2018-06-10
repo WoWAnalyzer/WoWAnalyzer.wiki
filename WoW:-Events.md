@@ -20,6 +20,7 @@ The following events are available:
 * `summon` ???
 * `create` ???
 * `death` triggered when an actor dies.
+* `instakill` ???
 * `destroy` ???
 * `extraattacks` ???
 * `aurabroken` ???
