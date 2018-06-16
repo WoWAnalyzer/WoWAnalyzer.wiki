@@ -1,4 +1,6 @@
-Most *required* style is enforced by ESLint. TLDR: Just fix the ESLint warnings and you're good.
+Most *required* style is enforced by ESLint.
+
+**TLDR: Just fix the ESLint warnings and you're good.**
 
 If you want a really comprehensive style guide, see the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). Our version is a mild variance of that with the aim to reduce the learning curve and interruptions.
 
