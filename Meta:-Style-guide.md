@@ -1,11 +1,16 @@
-Most *required* style is enforced by ESLint. If you want a really comprehensive style guide, see the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). Our version is a mild variance of that with the aim to reduce the learning curve and interruptions.
+Most *required* style is enforced by ESLint. 
 
-# Required
+If you want a really comprehensive style guide, see the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). Our version is a mild variance of that with the aim to reduce the learning curve and interruptions.
+
+# Recommended
+
+*While these rules are not required, anyone may come in and reformat your code to adhere to this style.*
 
 - Constant naming. See: https://github.com/airbnb/javascript#naming--uppercase
-
-# Optional
-
-*While these rules are optional these are the recommended style and anyone may come in and reformat your code.*
-
-
+- Import grouping (one newline between top level groups):
+  1. Libraries
+  2. Absolute imports (no newlines between subgroups)
+     1. common
+     2. Parser
+     3. Main
+  3. Relative imports
