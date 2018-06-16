@@ -26,15 +26,15 @@ Working on your first Pull Request? You can learn how from this *free* series, [
 
 ### Setting up a local environment
 
-Installation instructions can be found [here](wiki/Meta:-Setting-up-a-local-environment). It's a one-time thing and pretty quick.
+Installation instructions can be found [[here|Meta:-Setting-up-a-local-environment]]. It's a one-time thing and pretty quick.
 
 ### About the programming language
 
-If you're new to ES6, React or JSX, the [About the programming language](wiki/Meta:-About-the-programming-language) is a good introduction.
+If you're new to ES6, React or JSX, the [[About the programming language|Meta:-About-the-programming-language]] is a good introduction.
 
 ### The WoWAnalyzer framework
 
-If you want to read more documentation you can learn more about our framework on the [The WoWAnalyzer framework](wiki/Meta:-The-WoWAnalyzer-framework) page. Alternatively you can go through the existing source with "find in files" and learn by examples, or talk to us on Discord for shortcuts to what you want to do.
+If you want to read more documentation you can learn more about our framework on the [[The WoWAnalyzer framework|Meta:-The-WoWAnalyzer-framework]] page. Alternatively you can go through the existing source with "find in files" and learn by examples, or talk to us on Discord for shortcuts to what you want to do.
 
 ### Spec specific work
 
@@ -63,8 +63,8 @@ Make a feature branch `git checkout -b my-new-feature`. Start small. Try changin
 Looking into the Holy Paladin implementation is a great way to find out how to do things. This spec is usually the most up-to-date with the best practices in this project.
 
 How to develop parts of the app is further explained in the following files:
-- [a-new-spec.md](wiki/Meta:-OLD:-A-new-spec): Information on how to create a spec.
-- [a-new-module.md](wiki/Meta:-Making-a-module): Information on how to create a module.
+- [[a-new-spec.md|Meta:-OLD:-A-new-spec]]: Information on how to create a spec.
+- [[a-new-module.md|Meta:-Making-a-module]]: Information on how to create a module.
 
 Continue reading below for more general contribution information.
 
