@@ -91,4 +91,4 @@ If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS
 
 # Code review
 
-Our code review guidelines can be found [here](wiki/Meta:-Code-review). TL;DR: Fix errors in the `npm start` window, make sure your code is maintainable and doesn't have anything that could result in a bug or incorrect results.
+Our code review guidelines can be found [[here|Meta:-Code-review]]. TL;DR: Fix errors in the `npm start` window, make sure your code is maintainable and doesn't have anything that could result in a bug or incorrect results.
