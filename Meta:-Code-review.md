@@ -14,4 +14,4 @@ When you make a PR, Travis will start to run eslint and tests on your code. It h
 
 # Code style
 
-See [Meta: Code Style](wiki/Meta:-Style-guide).
+See [[Meta: Code Style|Meta:-Style-guide]].
