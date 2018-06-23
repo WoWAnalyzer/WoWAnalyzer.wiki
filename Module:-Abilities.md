@@ -39,7 +39,7 @@ Set this property to an `object` if the spell is on the GCD. This causes the abi
 
 - `base` - `number|func` The base GCD duration of the ability. Set this if the ability scales with Haste.
 - `minimum` - `number|func` The minimum GCD duration of the ability. The defaults to 50% the duration of `base` and should usually be omitted.
-- `static` - `number|func` The static GCD duration of the ability. Set this if the ability does NOT scale with Haste and is static. On rare occasions the GCD may be reduced (e.g. by "attach speed" increases), set this to a function instead. Example: `combatant => 1000 * (1 - (combatant.hasBuff(SPELLS.ADRENALINE_RUSH.id) ? 0.2 : 0))`
+- `static` - `number|func` The static GCD duration of the ability. Set this if the ability does NOT scale with Haste and is static. On rare occasions the GCD may be reduced (e.g. by "attack speed" increases), set this to a function instead. Example: `combatant => 1000 * (1 - (combatant.hasBuff(SPELLS.ADRENALINE_RUSH.id) ? 0.2 : 0))`
 
 Debugging:
 - If the timeline shows a few large overlaps you might have marked a spell as being on the GCD wrongly.
