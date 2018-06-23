@@ -32,8 +32,14 @@ The cooldown of a spell at the time of the call. If the cooldown is always stati
 ### `charges` : `number`
 The amount of charges the spell has by default. Reminder: only 1 charge will recharge at a time, so a spell having multiple charges will only have the amount of charges as extra possible casts during a fight.
 
-### `isOnGCD` : `bool` (default `false`)
-Whether the spell is on the GCD. You should set this to `true` for all spells that are on the GCD so the GCD is shown properly in the timeline and the AlwaysBeCasting module can calculate a correct downtime/active time.
+### `gcd` : `bool|object` (default `false`)
+Whether the spell is on the Global Cooldown (GCD). You should configure this for all spells. Set it to `false` for spells not on the GCD to make your intent for all abilities obvious. Please leave a comment if something is different from expectations.
+
+Set this property to an `object` if the spell is on the GCD. This causes the abilities to be shown properly in the timeline and the AlwaysBeCasting module can calculate a correct downtime/active time. The object can have the following props: 
+
+` `base` - `number|func` The base GCD duration of the ability. Set this if the ability scales with Haste.
+- `minimum` - `number|func` The minimum GCD duration of the ability. The defaults to 50% the duration of `base` and should usually be omitted.
+- `static` - `number|func` The static GCD duration of the ability. Set this if the ability does NOT scale with Haste and is static. On rare occasions the GCD may be reduced (e.g. by "attach speed" increases), set this to a function instead. Example: `combatant => 1000 * (1 - (combatant.hasBuff(SPELLS.ADRENALINE_RUSH.id) ? 0.2 : 0))`
 
 Debugging:
 - If the timeline shows a few large overlaps you might have marked a spell as being on the GCD wrongly.
