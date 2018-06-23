@@ -32,8 +32,8 @@ The cooldown of a spell at the time of the call. If the cooldown is always stati
 ### `charges` : `number`
 The amount of charges the spell has by default. Reminder: only 1 charge will recharge at a time, so a spell having multiple charges will only have the amount of charges as extra possible casts during a fight.
 
-### `gcd` : `bool|object` (default `false`)
-Whether the spell is on the Global Cooldown (GCD). You should configure this for all spells. Set it to `false` for spells not on the GCD to make your intent for all abilities obvious. Please leave a comment if something is different from expectations.
+### `gcd` : `null|object` (default `null`)
+Whether the spell is on the Global Cooldown (GCD). You should set this property for all abilities. Set it to `null` for abilities not on the GCD to make your intent obvious. Please leave a comment if something is different from expectations.
 
 Set this property to an `object` if the spell is on the GCD. This causes the abilities to be shown properly in the timeline and the AlwaysBeCasting module can calculate a correct downtime/active time. The object can have the following props: 
 
