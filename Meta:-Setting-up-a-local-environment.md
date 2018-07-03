@@ -18,7 +18,8 @@ To get the code running on your computer you will need a few things. You might a
     1. Go to project root
     2. Copy the `.env.local.example` file in the same directory
     3. Name it `.env.local`
-    4. Go to https://www.warcraftlogs.com/accounts/changeuser to get your WCL API key (at the bottom)
+    4. Go to https://www.warcraftlogs.com/profile to get your WCL API key (at the bottom)
+    5. On that page just above the API key, enter "WoWAnalyzer (development)" as the application name
     5. Open `.env.local` with your IDE and replace `INSERT_YOUR_OWN_API_KEY_HERE` in `.env.local` with your _public_ API key
 6. You're done installing once `npm install` finishes.
 
