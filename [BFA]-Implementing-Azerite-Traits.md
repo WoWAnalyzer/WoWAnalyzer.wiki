@@ -30,4 +30,4 @@ Note that if an item has been empowered (aka the final trait granting +5 ilvls h
 **tl;dr:**
 
  - If you want to implement a trait *and* it makes its own events with numbers, proceed as normal.
- - If you want to implement a trait *and* it doesn't make its own events, use `calculateAzeriteEffects` from `common/stats` to calculate the size of each effect.
+ - If you want to implement a trait *and* it doesn't make its own events or those events are missing numbers, use `calculateAzeriteEffects` from `common/stats` to calculate the size of each effect.
