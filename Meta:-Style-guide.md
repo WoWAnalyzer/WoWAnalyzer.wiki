@@ -4,7 +4,7 @@ We have a couple of basic `eslint` checks running in Travis and the `npm start` 
 
 **TLDR: Just fix the ESLint warnings and you're good.**
 
-If you want a really comprehensive style guide, see the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). Our version is a mild variance of that with the aim to reduce the learning curve and interruptions, but the Airbnb style guide is a bit more comprehensive.
+If you want a really comprehensive style guide, see the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript). Our version is a mild variance of that with the aim to reduce the learning curve and interruptions, but the Airbnb style guide is a bit more comprehensive and most rules lead to better code.
 
 # Code style
 
@@ -24,11 +24,11 @@ The guidelines are written in *do*s and *don't*s to be concise and clear, but mo
 
 - Please **don't** show multiple statistic boxes from 1 module (analyzer).
 - Please **don't** add tooltips that do not reveal any new information. This is to avoid having a tooltip on everything so that users do not stop reading them because they don't contain anything interesting most of the time.
+- Please **do** try to be consistent with other specs. If another spec solves the same problem you should seriously consider solving it the same way. If you think it should be solved differently, please discuss it.
 
 ### Technical guidelines
 
-- Please **do** try to be consistent with other specs. If another spec solves the same problem you should seriously consider solving it the same way. If you think it should be solved differently, please discuss it.
-- Please **don't** copy-paste easily sharable code (e.g. functions). Move them to `common` or `Parser/Core`.
+- Please **don't** copy-paste easily shareable code (e.g. functions). Move them to the common, core or shared directory.
 - Please **don't** use [Hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation) or variants on this.
 - Please **do** give *all* your variables a proper name.
 - Please **don't** include the name of the class in a property name (no `car.carSpeed`, just `speed` would be enough).
@@ -37,9 +37,9 @@ The guidelines are written in *do*s and *don't*s to be concise and clear, but mo
 - Please **don't** use relative paths ("../../") for things in the shared codebase, e.g. the `common`, `Main`, `Parser/Core` folders.
 - Please **do** use relative paths within your namespace, e.g. within your spec folder.
 - Please **don't** keep `console.log`s enabled in your code.
-- Please **don't** nest if-statements. Instead do a single if-statement per check and just return early.
+- Please **avoid** nested if-statements. Instead do a single if-statement per check and return early.
 - Please **do** use curly brackets for all blocks such as if-statements.
-- Please **don't** use increment (`++`) or decrement (`--`). Instead use `+=1` or `-=1`.
+- Please **don't** use increment (`++`) or decrement (`--`). Instead use `+= 1` or `-= 1`.
 - Constant naming. See: https://github.com/airbnb/javascript#naming--uppercase
 - Import grouping (one newline between top level groups):
   1. Libraries
@@ -48,3 +48,4 @@ The guidelines are written in *do*s and *don't*s to be concise and clear, but mo
      2. Parser
      3. Main
   3. Relative imports
+- Folders should be lower-case unless the contain an `index.js` representing a module or component.
