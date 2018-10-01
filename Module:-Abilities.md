@@ -1,6 +1,6 @@
 Every spec has an abilities configuration. This is a class the extends the `Abilities` class in `Parser/Core/Modules/Abilities` (further called `CoreAbilities`) and implements the `spellbook()` method to provide a list of all abilities available to your spec.
 
-[Example: Holy Paladin's abilities](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/src/Parser/Paladin/Holy/Modules/Abilities.js)
+[Example: Holy Paladin's abilities](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/src/parser/paladin/holy/modules/Abilities.js)
 
 # What you should include
 
