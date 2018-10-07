@@ -14,7 +14,7 @@ Working on your first Pull Request? You can learn how from this *free* series, [
 
 ### Setting up a local environment
 
-Installation instructions can be found [[here|Meta:-Setting-up-a-local-environment]]. It's a one-time thing and pretty quick.
+Installation instructions can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/README.md]]. It's a one-time thing and pretty quick.
 
 ### About the programming language
 
