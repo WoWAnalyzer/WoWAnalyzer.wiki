@@ -39,12 +39,12 @@ That should cover the core basics of the project and should prepare you to dive 
 The main folder structure of the project is as follows:
 
  - `/src` has all code for the front-end analysis
-   - `/src/common` has a lot of utilities, you'll probably have to add to the `SPELLS` and `ITEMS` at some point if you're adding analyzers.
-   - `/src/Main` has core layout/rendering stuff, you shouldn't need to enter this at all for analyzers.
-   - `/src/Parser` this has all the combat log parsers and analyzers for all classes and specs.
-     - `/src/Parser/Core` "Core" is the name for everything that's shared across most specs. This folder contains most of the shared JS classes and analyzers.
-     - `src/Parser/Paladin` Paladin specific code is here.
-     - `src/Parser/Paladin/Holy` Holy Paladin specific code is here, including Holy Paladin "CombatLogParser" which is like a mission control for modules (you enable/disable modules here).
-   - `/src/tests` **deprecated**, the old test location. Please add new tests next to the file they're testing with the `*.test.js` naming convention.
-   - `src/CHANGELOG.js` the changelog for core features (anything affecting all users).
+   - `src/common` has a lot of utilities, you'll probably have to add to the `SPELLS` and `ITEMS` at some point if you're adding analyzers.
+   - `src/interface` has core interface stuff, you shouldn't need to enter this at all for analyzers.
+   - `src/parser` this has all the combat log parsers and analyzers for all classes and specs.
+     - `src/parser/core` "Core" is the name for everything that's at the core of the analysis.
+     - `src/parser/shared` has shared modules.
+     - `src/parser/paladin` Paladin specific code is here.
+     - `src/parser/paladin/holy` Holy Paladin specific code is here, including Holy Paladin "CombatLogParser" which is like a mission control for modules (you enable/disable modules here).
+   - `src/CHANGELOG.js` the changelog for core and shared features (anything affecting all users).
  - `/server` has the code for the back-end (the DiscordBot is in another repo, click the organization to find it)
