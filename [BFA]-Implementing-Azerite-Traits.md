@@ -16,12 +16,12 @@ constructor() {
     }
 
     const ranks = this.selectedCombatant.traitsBySpellId[SPELLS.AZERITE_GEMHIDE];
-    for(const rank of ranks) {
+    ranks.forEach(rank => {
         // assuming you `import { calculateAzeriteEffects } from 'common/stats';`
         const [armor, avoidance] = calculateAzeriteEffects(SPELLS.AZERITE_GEMHIDE, rank);
         this.avoidance += avoidance;
         this.armor += armor;
-    }
+    });
 }
 ```
 
