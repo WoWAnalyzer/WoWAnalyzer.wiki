@@ -22,7 +22,7 @@ If you're new to ES6, React or JSX, the [[About the programming language|Meta:-A
 
 ### The WoWAnalyzer framework
 
-To learn more about our framework visit the [[The WoWAnalyzer framework|Meta:-The-WoWAnalyzer-framework]] page. Alternatively you can go through the existing source with "find in files" and learn by examples, or talk to us on Discord for shortcuts to what you want to do.
+To learn more about our framework visit the [[The WoWAnalyzer framework|Meta:-The-WoWAnalyzer-framework]] page. Alternatively, you can go through the existing source with "find in files" and learn by examples. You can also talk to us on Discord for shortcuts on how to approach what you want to do.
 
 ### Spec specific work
 
