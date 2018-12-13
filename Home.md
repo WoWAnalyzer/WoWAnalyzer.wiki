@@ -27,9 +27,9 @@ To learn more about our framework visit the [[The WoWAnalyzer framework|Meta:-Th
 ### Spec specific work
 
 You don't need to to do anything special to add something for a spec. The real issue preventing specs from being developed is that in order to add a spec, you need to have the following 3 properties:
-1. Know the spec well enough to actually create something useful
+1. Know the spec well enough to create something useful
 2. Know how to program well enough to implement the analysis
-3. Have the time and motivation to actually do it
+3. Have the time and motivation to do it
 
 We have worked hard to provide you with many tools to make step 2 as easy as possible. Things such as calculating the downtime (Always Be Casting) and Cast Efficiency have been worked out so that it's a matter of only a few lines of configuration code to get them to work, but more advanced analysis such as the gains from a spec's specific mastery usually require custom code. But you don't worry about that yet; start small.
 
