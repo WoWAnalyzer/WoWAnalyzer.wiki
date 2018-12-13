@@ -34,7 +34,7 @@ You don't need to to do anything special to add something for a spec. The real i
 We have worked hard to provide you with many tools to make step 2 as easy as possible. Things such as calculating the downtime (Always Be Casting) and Cast Efficiency have been worked out so that it's a matter of only a few lines of configuration code to get them to work, but more advanced analysis such as the gains from a spec's specific mastery usually require custom code. But you don't worry about that yet; start small.
 
 If you're looking for something to add to your spec you can check the issue list or check if your spec needs anything of the following:
-* Add something that can not be analyzed yet that people are interested in (e.g. the value of your mastery)
+* Add something that can not be analyzed, and that people are interested in (e.g. the value of your mastery)
 * Add suggestions for common issues
     * Look at what other people look for when analyzing logs, and copy that analysis into the analyzer with appropriate suggestions
 * Tune suggestion thresholds to give better advice (on-going)
