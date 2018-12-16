@@ -17,10 +17,10 @@ node scripts/test-tools/download-log.js protection-paladin-example YngbjftpzhCAQ
 
 # Adding Integration (Consistency) Tests
 
-The easiest kind of test to implement is the *consistency test*, which simply checks that the output hasn't changed and gives you a diff if it has. You can instrument your entire spec's `CombatLogParser` with the `CombatLogParserIntegrationTest` tool. For example, this is the `CombatLogParser.test.js` in the Protection Paladin analyzer:
+The easiest kind of test to implement is the *consistency test*, which simply checks that the output hasn't changed and gives you a diff if it has. You can instrument your entire spec's `CombatLogParser` with the `integrationTest` tool. For example, this is the `CombatLogParser.test.js` in the Protection Paladin analyzer:
 
 ```js
-import integrationTest from 'parser/core/tests/CombatLogParserIntegrationTest';
+import integrationTest from 'parser/core/tests/integrationTest';
 import CombatLogParser from './CombatLogParser';
 
 describe('The Protection Paladin Analyzer', integrationTest(
