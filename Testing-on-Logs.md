@@ -9,10 +9,10 @@ For a test to use a *real log*, it must be downloaded and saved in the repositor
 node scripts/test-tools/download-log.js <desired-filename> <report-code> <fight-id> <player-id>
 ```
 
-For example, this command downloads the [example log](https://www.wowanalyzer.com/report/YngbjftpzhCAQFPL/1-Heroic+Vectis+-+Kill+(5:23)/1-Terdburglar) for Prot Paladins:
+For example, this command downloads the [example log](https://www.wowanalyzer.com/report/YngbjftpzhCAQFPL/1-Heroic+Vectis+-+Kill+(5:23)/1-Terdburglar) for Protection Paladins:
 
 ```
-node scripts/test-tools/download-log.js prot-pally-example YngbjftpzhCAQFPL 1 1
+node scripts/test-tools/download-log.js protection-paladin-example YngbjftpzhCAQFPL 1 1
 ```
 
 # Adding Integration (Consistency) Tests
