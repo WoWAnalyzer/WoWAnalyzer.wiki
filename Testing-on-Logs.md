@@ -6,7 +6,7 @@ Historically, we have used handwritten example logs with known outputs in our te
 For a test to use a *real log*, it must be downloaded and saved in the repository. A script has been provided to do so. If you know the log ID, fight ID, and player ID (all obtainable from pulling up the log on the analyzer), then this command downloads and saves the log for later use:
 
 ```
-node scripts/test-tools/download-log.js <report-code> <log-id> <fight-id> <player-id>
+node scripts/test-tools/download-log.js <desired-filename> <report-code> <fight-id> <player-id>
 ```
 
 For example, this command downloads the [example log](https://www.wowanalyzer.com/report/YngbjftpzhCAQFPL/1-Heroic+Vectis+-+Kill+(5:23)/1-Terdburglar) for Prot Paladins:
