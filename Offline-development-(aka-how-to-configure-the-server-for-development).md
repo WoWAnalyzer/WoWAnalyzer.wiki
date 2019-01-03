@@ -37,4 +37,4 @@ REACT_APP_SERVER_BASE=http://localhost:3001/
 # 5
 Fire up the dev servers by calling the `npm start` command in both the repository root and the `server` directory.
 
-Open a report. After loading initially, it will now be cached indefinitely.
+You can develop like normally on http://localhost:3000/. Any API calls will be sent to your local development server instead of our API. Open a report. After loading initially, it will now be cached indefinitely.
