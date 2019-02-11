@@ -26,7 +26,7 @@ BATTLE_NET_API_CLIENT_SECRET=your-battlenet-client-secret
 We change the port so we can have the front-end dev server running at the same time.
 
 # 4
-Make a `.env.development.local` in your repository root with the following content:
+Make a `.env.development.local` in your **repository root** (NOT the server directory) with the following content:
 
 ```
 # Get it here: https://www.warcraftlogs.com/profile
