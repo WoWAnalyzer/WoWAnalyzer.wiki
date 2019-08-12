@@ -77,3 +77,34 @@ statistic() {
   }
 ```
 </details>
+
+### Tabs
+
+Tabs are special types of statistics. See the code example below.
+
+<details><summary>Example code</summary>
+
+```jsx
+statistic() {
+    return (
+      <Panel
+        title={<Trans>Beacon healing sources</Trans>}
+        explanation={(
+          <Trans>
+            Beacon healing is triggered by the <b>raw</b> healing done of your primary spells. This breakdown shows the amount of effective beacon healing replicated by each beacon transfering heal.
+          </Trans>
+        )}
+        position={120}
+        pad={false}
+      >
+        <BeaconHealingBreakdown
+          totalHealingDone={this.healingDone.total}
+          totalBeaconHealing={this._totalBeaconHealing}
+          beaconHealingBySource={this._beaconHealingBySource}
+          fightDuration={this.owner.fightDuration}
+        />
+      </Panel>
+    );
+  }
+```
+</details>
