@@ -7,6 +7,7 @@ Using the `suggestions(when)` method you can add one or more suggestions. Sugges
 See this page for more information on suggestions: https://github.com/WoWAnalyzer/WoWAnalyzer/wiki/Meta:-Suggestions
 
 <details><summary>Example code</summary>
+```jsx
   get uptimeSuggestionThresholds() {
     return {
       actual: this.uptime,
@@ -30,6 +31,7 @@ See this page for more information on suggestions: https://github.com/WoWAnalyze
         .recommended(<Trans>&gt;${formatPercentage(recommended)}% is recommended</Trans>);
     });
   }
+```
 </details>
 
 ## Statistic
@@ -38,3 +40,38 @@ Statistics are viewable on the statistics tabs. They come in various different s
 
 See this page for more on statistic boxes: https://github.com/WoWAnalyzer/WoWAnalyzer/wiki/Statistic-boxes
 
+<details>
+<summary>Example code</summary>
+```jsx
+statistic() {
+    const history = this.selectedCombatant.getBuffHistory(SPELLS.RULE_OF_LAW_TALENT.id);
+
+    return (
+      <StatisticBar
+        position={STATISTIC_ORDER.CORE(31)}
+        wide
+        size="small"
+      >
+        <div className="flex">
+          <div className="flex-sub icon">
+            <SpellIcon id={SPELLS.RULE_OF_LAW_TALENT.id} />
+          </div>
+          <div className="flex-sub value">
+            <Trans>
+              {formatPercentage(this.uptime, 0)}% <small>uptime</small>
+            </Trans>
+          </div>
+          <div className="flex-main chart" style={{ padding: 15 }}>
+            <UptimeBar
+              uptimeHistory={history}
+              start={this.owner.fight.start_time}
+              end={this.owner.fight.end_time}
+              style={{ height: '100%' }}
+            />
+          </div>
+        </div>
+      </StatisticBar>
+    );
+  }
+```
+</details>
