@@ -108,3 +108,7 @@ statistic() {
   }
 ```
 </details>
+
+## No output
+
+Some modules only serve as helpers to other modules. These may have no output at all.
