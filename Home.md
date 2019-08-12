@@ -80,3 +80,5 @@ If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS
 # Code review
 
 Our code review guidelines can be found [[here|Meta:-Code-review]]. TL;DR: Fix errors in the `npm start` window, make sure your code is maintainable and doesn't have anything that could result in a bug or incorrect results.
+
+It often helps to do a review pass on your own code after submitting a review. Fix things that you think are weird in hindsight, or leave a comment to explain certain choices (consider a comment in the code before placing one on GitHub).
