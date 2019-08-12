@@ -7,6 +7,7 @@ Using the `suggestions(when)` method you can add one or more suggestions. Sugges
 See this page for more information on suggestions: https://github.com/WoWAnalyzer/WoWAnalyzer/wiki/Meta:-Suggestions
 
 <details><summary>Example code</summary>
+
 ```jsx
   get uptimeSuggestionThresholds() {
     return {
@@ -42,6 +43,7 @@ See this page for more on statistic boxes: https://github.com/WoWAnalyzer/WoWAna
 
 <details>
 <summary>Example code</summary>
+
 ```jsx
 statistic() {
     const history = this.selectedCombatant.getBuffHistory(SPELLS.RULE_OF_LAW_TALENT.id);
