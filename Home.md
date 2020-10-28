@@ -14,7 +14,7 @@ Working on your first Pull Request? You can learn how from this *free* series, [
 
 ### Setting up a local environment
 
-Installation instructions can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/README.md]]. It's a one-time thing and pretty quick.
+Installation instructions can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/shadowlands/README.md]]. It's a one-time thing and pretty quick.
 
 ### About the programming language
 
@@ -68,7 +68,7 @@ Remember to update the changelog if the changes made will be noticed by users.
 
 We work on this project on a voluntary basis with busy schedules. Some days we have a lot of time available to work on it, other days we are very limited. This can lead to slower PR review times, so please bear with us. Our goal is to respond to small PRs within 24 hours, and anything else within 48 hours. Large or complex PRs may take longer to be reviewed as we wish to be thorough. We strife to never leave an action required on our end for more than 7 days. If you haven't heard anything by then, feel free to ping us as you deem appropriate.
 
-If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS](/WoWAnalyzer/WoWAnalyzer/blob/master/src/CONTRIBUTORS.js) file.
+If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS](/WoWAnalyzer/WoWAnalyzer/blob/shadowlands/src/CONTRIBUTORS.ts) file.
 
 <table align="center">
   <tr>
