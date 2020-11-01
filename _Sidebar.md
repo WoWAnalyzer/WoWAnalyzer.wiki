@@ -26,7 +26,7 @@
     * Shamans
     * Warlocks
     * Warriors
-* Deprecated Wiki Articles
+* Older Wiki Articles
   * Meta
     * [Code Review](Code-Review)
     * [About the programming language](About-the-programming-language)
