@@ -1,38 +1,38 @@
 * [Home](Home)
 * [Starters Guide](Starters-Guide)
-* [Frequently Asked Questions]
-* [Warcraft Logs]
+* Frequently Asked Questions
+* Warcraft Logs
   * [Testing on Logs](Testing-on-Logs)
-* [Testing]
+* Testing
   * [Setting up Integration Tests](Integration-Tests)
 * [Types of Combat Log Events](Combat-Log-Events)
-* [Battle for Azeroth]
+* Battle for Azeroth
   * [Azerite Traits](Azerite-Traits)
-* [Shadowlands]
-  * [Legendaries]
-  * [Soulbinds]
-    * [Soulbind Abilities]
-  * [Conduits]
+* Shadowlands
+  * Legendaries
+  * Soulbinds
+    * Soulbind Abilities
+  * Conduits
 * Classes
-    * [Death Knights]
-    * [Demon Hunters]
-    * [Druids]
-    * [Hunters]
-    * [Mages]
-    * [Monks]
-    * [Paladins]
-    * [Priests]
-    * [Rogues]
-    * [Shamans]
-    * [Warlocks]
-    * [Warriors]
-* [Deprecated Wiki Articles]
-  * [Meta]
+    * Death Knights
+    * Demon Hunters
+    * Druids
+    * Hunters
+    * Mages
+    * Monks
+    * Paladins
+    * Priests
+    * Rogues
+    * Shamans
+    * Warlocks
+    * Warriors
+* Deprecated Wiki Articles
+  * Meta
     * [Code Review](Code-Review)
     * [About the programming language](About-the-programming-language)
     * [Style Guide](Style-guide)
     * [The WoWAnalyzer Framework](The-WoWAnalyzer-framework)
-  * [Module]
+  * Module
     * [Making a Module](Making-a-module)
     * [Module Output](Module-output)
     * [Abilities](Abilities)
