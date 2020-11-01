@@ -18,11 +18,11 @@ Installation instructions can be found [[here|https://github.com/WoWAnalyzer/WoW
 
 ### About the programming language
 
-If you're new to ES6, React or JSX, the [[About the programming language|Meta:-About-the-programming-language]] is a good introduction.
+If you're new to ES6, React or JSX, the [[About the programming language|About-the-programming-language]] is a good introduction.
 
 ### The WoWAnalyzer framework
 
-To learn more about our framework visit the [[The WoWAnalyzer framework|Meta:-The-WoWAnalyzer-framework]] page. Alternatively, you can go through the existing source with "find in files" and learn by examples or talk to us on Discord for shortcuts on how to approach what you want to do.
+To learn more about our framework visit the [[The WoWAnalyzer framework|The-WoWAnalyzer-framework]] page. Alternatively, you can go through the existing source with "find in files" and learn by examples or talk to us on Discord for shortcuts on how to approach what you want to do.
 
 ### Spec specific work
 
@@ -51,8 +51,7 @@ Make a feature branch `git checkout -b my-new-feature`. Start small. Try changin
 Looking into the Holy Paladin implementation is a great way to find out how to do things. This spec is usually the most up-to-date with the best practices in this project.
 
 How to develop parts of the app is further explained in the following files:
-- [[a-new-spec.md|Meta:-OLD:-A-new-spec]]: Information on how to create a spec.
-- [[a-new-module.md|Meta:-Making-a-module]]: Information on how to create a module.
+- [[a-new-module.md|Making-a-module]]: Information on how to create a module.
 
 Continue reading below for more general contribution information.
 
@@ -79,6 +78,6 @@ If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS
 
 # Code review
 
-Our code review guidelines can be found [[here|Meta:-Code-review]]. TL;DR: Fix errors in the `npm start` window, make sure your code is maintainable and doesn't have anything that could result in a bug or incorrect results.
+Our code review guidelines can be found [[here|Code-review]]. TL;DR: Fix errors in the `npm start` window, make sure your code is maintainable and doesn't have anything that could result in a bug or incorrect results.
 
 It often helps to do a review pass on your own code after submitting a review. Fix things that you think are weird in hindsight, or leave a comment to explain certain choices (consider a comment in the code before placing one on GitHub).
