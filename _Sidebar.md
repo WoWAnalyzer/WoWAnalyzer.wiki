@@ -1,5 +1,4 @@
 * [Home](Home)
-* [Starters Guide](Starters-Guide)
 * Frequently Asked Questions
 * Warcraft Logs
   * [Testing on Logs](Testing-on-Logs)
