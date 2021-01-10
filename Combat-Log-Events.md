@@ -17,7 +17,7 @@ The following events are available:
 * `removedebuff` triggered when a debuff is removed.
 * `removebuffstack` triggered when a buff stack is removed.
 * `removedebuffstack` triggered when a debuff stack is removed.
-* `summon` ???
+* `summon` triggered when a pet/totem/guardian/minon is summoned by the player.
 * `create` ???
 * `death` triggered when an actor dies.
 * `instakill` ???
@@ -30,7 +30,7 @@ The following events are available:
 * `leech` ???
 * `energize` triggered when an effect gives resources (e.g. Blessing of Wisdom mana regeneration).
 * `drain` triggered when an effect drains resources (e.g. the extra Energy spent for Ferocious Bite).
-* `resurrect` ???
+* `resurrect` triggered when a dead player is brought back to life.
 * `encounterstart` never triggered as we filter by selected player's actor id and this has no actor id. Use `on_initialized()` instead.
 * `encounterend` never triggered as we filter by selected player's actor id and this has no actor id. Use `on_finished()` instead.
 
