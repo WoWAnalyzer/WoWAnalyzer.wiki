@@ -12,3 +12,5 @@ While WoWAnalyzer should (mostly) work without any updates for a new tier, there
 
 - [ ] Bump the game version in [`game/VERSIONS`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/shadowlands/src/game/VERSIONS.ts)
 - [ ] Check with active contributors for each spec to see if a compatibility bump is okay.
+
+New patch systems (e.g. domination shards) are too...special...to cover in this document.
