@@ -38,13 +38,14 @@ That should cover the core basics of the project and should prepare you to dive 
 
 The main folder structure of the project is as follows:
 
+
  - `/src` has all code for the front-end analysis
    - `src/common` has a lot of utilities, you'll probably have to add to the `SPELLS` and `ITEMS` at some point if you're adding analyzers.
    - `src/interface` has core interface stuff, you shouldn't need to enter this at all for analyzers.
    - `src/parser` this has all the combat log parsers and analyzers for all classes and specs.
      - `src/parser/core` "Core" is the name for everything that's at the core of the analysis.
-     - `src/parser/shared` has shared modules.
-     - `src/parser/paladin` Paladin specific code is here.
-     - `src/parser/paladin/holy` Holy Paladin specific code is here, including Holy Paladin "CombatLogParser" which is like a mission control for modules (you enable/disable modules here).
+     - `src/parser/shared` has shared modules.control for modules (you enable/disable modules here).
    - `src/CHANGELOG.js` the changelog for core and shared features (anything affecting all users).
+ - `/analysis/paladin` Paladin specific code is here.
+ - `/analysis/paladinholy` Holy Paladin specific code is here, including Holy Paladin "CombatLogParser" which is like a mission 
  - `/server` has the code for the back-end (the DiscordBot is in another repo, click the organization to find it)
