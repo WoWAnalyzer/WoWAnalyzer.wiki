@@ -5,8 +5,6 @@
   * [Setting up Integration Tests](Integration-Tests)
 * [Types of Combat Log Events](Combat-Log-Events)
 * [APL Checker](APLCheck)
-* Battle for Azeroth
-  * [Azerite Traits](Azerite-Traits)
 * Older Wiki Articles
   * Meta
     * [Code Review](Code-Review)
