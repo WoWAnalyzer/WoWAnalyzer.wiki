@@ -1,5 +1,4 @@
 * [Home](Home)
-* Frequently Asked Questions
 * Warcraft Logs
   * [Testing on Logs](Testing-on-Logs)
 * Testing
@@ -8,24 +7,6 @@
 * [APL Checker](APLCheck)
 * Battle for Azeroth
   * [Azerite Traits](Azerite-Traits)
-* Shadowlands
-  * Legendaries
-  * Soulbinds
-    * Soulbind Abilities
-  * Conduits
-* Classes
-    * Death Knights
-    * Demon Hunters
-    * Druids
-    * Hunters
-    * Mages
-    * Monks
-    * Paladins
-    * Priests
-    * Rogues
-    * Shamans
-    * Warlocks
-    * Warriors
 * Older Wiki Articles
   * Meta
     * [Code Review](Code-Review)
@@ -38,5 +19,3 @@
     * [Abilities](Abilities)
     * [Checklist](Checklist)
     * [Death Recap](Death-recap)
-    * [Suggestions](Suggestions)
-  * [Offline Development](Offline-development)
