@@ -4,7 +4,8 @@
 * Testing
   * [Setting up Integration Tests](Integration-Tests)
 * [Types of Combat Log Events](Combat-Log-Events)
-* [APL Checker](APLCheck)
+* Tools & Features
+  * [APL Checker](APLCheck)
 * Meta
   * [Code Review](Code-Review)
   * [About the programming language](About-the-programming-language)
