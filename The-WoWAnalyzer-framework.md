@@ -1,6 +1,6 @@
-We're using *EcmaScript 6* for code, this is a modern version of JavaScript. Code is transpiled from ES6 to JS with the `npm start` command whenever you make changes to anything, and the browser then automatically refreshes. This usually takes 1 to 3 seconds. If you want to know more about the DevOps for the front-end see the [Create React App readme](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/master/cra-README.md).
+We use [TypeScript](typescriptlang.org/) for all new code. This is a modern variant of JavaScript that supports typechecking before the code hits the browser. Code is transpiled to JS with the `npm start` command whenever you make changes to anything, and the browser then automatically refreshes. This usually takes 1 to 3 seconds.
 
-If you want to learn (modern) JavaScript these book series are recommended: https://github.com/getify/You-Dont-Know-JS
+If you want to learn (modern) JavaScript these book series are recommended: https://github.com/getify/You-Dont-Know-JS. Most of this is applicable to TypeScript, which uses very similar syntax and patterns.
 
 # Overview
 
@@ -10,42 +10,110 @@ The below image attempts to give you an overview of the app setup. If you're goi
 
 # Analyzers and Normalizers
 
-At this time there are two types of modules: Analyzers and Normalizers.
+At this time there are two types of modules: `Analyzer`s and `Normalizer`s.
 
-# Normalizers
+## Analyzers
 
-There are a lot of bugs in combat logs that make analysis harder. Normalizers, which are also known in the code as EventsNormalizers, are used to work around these issues. They receive the full events list prior to analysis and change its order, values or even fabricate new events to make it more consistent, less buggy and easier to analyze. You usually won't have to make your own normalizer and should always try to solve things without one first.
+An `Analyzer` is an object that responds to events and produces some kind of analytical output. It is worth looking at a very simple example before going further. Let's look at an example Analyzer that just calculates the average number of targets hit by an AoE spell (Keg Smash) over the course of a fight.
 
-# Analyzers
+```tsx
+import Analyzer, { Options, SELECTED_PLAYER } from 'parser/core/Analyzer';
+import Events, { CastEvent, DamageEvent } from 'parser/core/Events';
+import talents from 'common/TALENTS/monk';
 
-Everything else is called an Analyzer, these modules analyze events to calculate a result.
+// 1 - all Analyzers extend this class, or one of its subclasses.
+export default class KegSmash extends Analyzer {
+  private totalCasts = 0;
+  private totalHits = 0;
 
-A few analyzers also trigger custom events so are very similar to EventsNormalizer, this is usually not to fix issues in the combat log but to introduce new events that the combat log does not support (e.g. stat rating changes). This is also pretty advanced and I only mention this so you're not surprised when you run into code like this or fabricated events.
+  constructor(options: Options) {
+    // 2 - setting the `active` property controls whether the analyzer is shown
+    this.active = this.selectedCombatant.hasTalent(talents.KEG_SMASH_BREWMASTER_TALENT);
+    if (!this.active) {
+      return;
+    }
 
-Most analyzers are completely isolated with no information going out except how to display the results. When you look at the results page you'll see a lot of boxes with information in them, almost every single one of them is a single Analyzer. Suggestions are special in that they're usually mixed all over the place, but it's pretty rare to find a suggestion without a box.
+    // 3 - in order to receive events, we need to add event listeners
+    this.addEventListener(Events.cast.spell(talents.KEG_SMASH_BREWMASTER_TALENT).by(SELECTED_PLAYER), this.recordCast);
+    this.addEventListener(Events.damage.spell(talents.KEG_SMASH_BREWMASTER_TALENT).by(SELECTED_PLAYER), this.recordDamage);
+  }
 
-Analyzers can display their results in different sorts of formats: statistic (a box like healing/damage done), item (shows in the item list), suggestion (to show one or more suggestions), a tab (some output is too big for one box), or an "extra panel" which would be another panel underneath the items panel. Obviously the most common ones are statistics (aka statistic boxes), items and suggestions.
+  // 4 - these event listeners can do (almost) anything. you will frequently need to track some state to handle complex log data.
+  private recordCast(event: CastEvent) {
+    this.totalCasts += 1;
+  }
 
-Not all analyzers even listen to events, like the [Rule of Law](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/a5087fbd21f86ea3cf5281ab33c2da0f09d9336e/src/Parser/Paladin/Holy/Modules/Talents/RuleOfLaw.js) analyzer which just asks another module for the buff uptime and shows that (that other module takes care of the event listening). Take a look at this module to get a good grasp of a regular analyzer.
+  private recordDamage(event: DamageEvent) {
+   this.totalHits += 1;
+  }
 
-A good example of a module that does use events for its analysis is the [Ilterendi](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/a5087fbd21f86ea3cf5281ab33c2da0f09d9336e/src/Parser/Paladin/Holy/Modules/Items/Ilterendi.js#L18) module for the Holy Paladin legendary [Ilterendi, Crown Jewel of Silvermoon](http://www.wowhead.com/item=137046/ilterendi-crown-jewel-of-silvermoon); it increases a player's healing done by 15% when the buff is active. The modules calculates the effective healing done by just this effect. Take a look at this module and notice how we're listening to heal events by the selected player through `on_byPlayer_heal`.
+  // 5 - we can use the tracked data any way that we want. here, we're just going to calculate the average.
+  get averageHitsPerCast() {
+    if (this.totalCasts === 0) {
+      return 0;
+    }
 
-Adding a new analyzer can be as simple as finding a similar one and copying it into your spec folder. Modify it as required and enable it in your CombatLogParser. The CombatLogParser is like a *mission control center* that takes care of enabling modules and passing along events. Each spec has exactly one. For an example see the [Holy Paladin CombatLogParser](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/a5087fbd21f86ea3cf5281ab33c2da0f09d9336e/src/Parser/Paladin/Holy/CombatLogParser.js#L59). Most CombatLogParsers don't have more than just the `specModules` static property. This is a list of all modules you wish to load. Loading does not mean they're also active, a module decides for itself if it's active through its `active` property. If a module is active the `suggestions(when)`, `statistic()`, `item()` methods (and a few others) determine how they're rendered. If you look closely you'll notice that our previously mentioned RuleOfLaw and Ilterendi modules are in this list. This is what causes the Rule of Law statistic box to appear, and the Ilterendi contribution to be visible in the items panel.
+    return this.totalHits / this.totalCasts;
+  }
 
-That should cover the core basics of the project and should prepare you to dive in and make your own new Analyzer.
+  // 6 - to show results on the Statistics page, we implement the `statistic` function
+  statistic() {
+    // ...but we're not going to do that in this document :)
+  }
+}
+```
 
-# Folder structure
+This breaks down the structure that most analyzers will have:
 
-The main folder structure of the project is as follows:
+1. Start with a simple class that extends the `Analyzer` base class.
+2. If you're working with an optional spell or item, you should check that the player has it here. We don't want to run analysis for every trinket and talent in the game when only a few can be selected!
+3. Add any event listeners that you're going to need to do your analysis. Often, it won't be clear what you need until you get further in development. A good way to get started is by finding a similar spell and looking at how analysis for it is implemented.
+4. Implement the bodies of the event listeners. These can start empty and get filled in later.
+5. Do something with the analysis!
+
+This leaves out (6), which is showing the analysis on the Statistics page. The best way to learn how to implement one of these is to look for other spells that are similar and seeing what they do. There is a lot of flexibility in what you can show---far more than we can cover here!
+
+### Dependencies
+
+It is also possible to have your analysis depend on another module. To do that, you set up a `dependencies` object. The required modules will be injected into your class when the analysis is being run. For example, if we wanted out `KegSmash` analyzer to depend on the output of the `StormstoutsLastKeg` analyzer, we would do:
+
+```ts
+// 1 - add the import
+import StormstoutsLastKeg from 'analysis/retail/monk/brewmaster/modules/talents/StormstoutsLastKeg';
+
+export default class KegSmash extends Analyzer {
+  // 2 - add the dependency to the class
+  // dependencies are conventionally listed first.
+  static dependencies = {
+    stormstouts: StormstoutsLastKeg,
+  };
+
+  // 3 - declare the field type for the typechecker
+  protected stormstouts!: StormstoutsLastKeg;
+
+  // 4 - use the field somewhere!
+  myAnalysis() {
+    const value = this.stormstouts.getSomeAnalysisResult();
+  }
+
+  // ...
+}
+```
+
+### Where to Find Examples
+
+There are a few classes that have been updated for Dragonflight (to some degree) already that will be useful for examples.
+
+- [Havoc & Vengeance Demon Hunter](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/demonhunter)
+- [Brewmaster Monk](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/monk/brewmaster)
+- [Restoration Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/druid/restoration)
+- [Feral Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/druid/feral)
 
 
- - `/src` has all code for the front-end analysis
-   - `src/common` has a lot of utilities, you'll probably have to add to the `SPELLS` and `ITEMS` at some point if you're adding analyzers.
-   - `src/interface` has core interface stuff, you shouldn't need to enter this at all for analyzers.
-   - `src/parser` this has all the combat log parsers and analyzers for all classes and specs.
-     - `src/parser/core` "Core" is the name for everything that's at the core of the analysis.
-     - `src/parser/shared` has shared modules.control for modules (you enable/disable modules here).
-   - `src/CHANGELOG.js` the changelog for core and shared features (anything affecting all users).
- - `/analysis/paladin` Paladin specific code is here.
- - `/analysis/paladinholy` Holy Paladin specific code is here, including Holy Paladin "CombatLogParser" which is like a mission 
- - `/server` has the code for the back-end (the DiscordBot is in another repo, click the organization to find it)
+## Normalizers
+
+There are a lot of bugs in combat logs that make analysis harder. Normalizers are used to work around these issues. They receive the full events list prior to analysis and change its order, values or even fabricate new events to make it more consistent, less buggy and easier to analyze. You usually won't have to make your own normalizer and should always try to solve things without one first.
+
+### Common Normalizers
+
+- [`EventOrderNormalizer`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/parser/core/EventOrderNormalizer.ts) ([Example Use](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/analysis/retail/monk/brewmaster/normalizers/ExpelHarm.ts)) reorders events so that they occur in a consistent order. For example: you could fix it so that a cast always occurs before the buff you get from the cast.
