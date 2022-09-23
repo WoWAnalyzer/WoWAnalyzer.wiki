@@ -1,4 +1,6 @@
 * [Home](Home)
+* Dragonflight
+  * [Enabling a Spec for Dragonflight](Enabling-a-Spec-for-Dragonflight)
 * Warcraft Logs
   * [Testing on Logs](Testing-on-Logs)
 * Testing
