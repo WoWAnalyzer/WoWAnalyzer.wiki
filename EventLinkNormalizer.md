@@ -127,3 +127,91 @@ onDamageMyAbility(event) {
 ```
 
 Note that the Analyzer can now focus entirely on the analysis, and doesn't have to keep track of a lot of state. Also notice that the module is now explicitly tied by dependency to the EventLinkNormalizer because of its use of `consumedProc` and `getHardcast`.
+
+## Other Examples ##
+Below are some more examples of what can be done with EventLinkNormalizer
+
+### Track number of targets hit with an AoE ability ###
+We want to make sure the player is using their AoE ability correctly (in range of targets, don't use in single target). Doing the average calculation (cast event count / damage event count) will fail to detect when an individual cast was incorrect.
+
+Normalizer
+```ts
+const EVENT_LINKS: EventLink[] = [
+  {
+    linkRelation: HIT_TARGET,
+    linkingEventId: SPELLS.MY_AOE.id,
+    linkingEventType: EventType.Cast,
+    referencedEventId: SPELLS.MY_AOE.id,
+    referencedEventType: EventType.Damage,
+    forwardBufferMs: CAST_BUFFER_MS,
+    backwardBufferMs: CAST_BUFFER_MS,
+    anyTarget: true, // by default, EventLinkNormalizer only links events with same target
+  },
+];
+
+class AoeHitLinker extends EventLinkNormalizer {
+  constructor(options: Options) {
+    super(options, EVENT_LINKS);
+  }
+}
+
+export function getHitCount(aoeCastEvent: CastEvent): number {
+  return GetRelatedEvents(aoeCastEvent, HIT_TARGET).length;
+}
+```
+Analyzer:
+```ts
+...
+
+onCastMyAoe(event: CastEvent) {
+  const hits = getHitCount(event);
+  if (hits === 0) {
+    // Tally for Guide / suggestion - player wasn't in range to hit anything!
+  } else if (hits === 1) {
+    // Tally for Guide / suggestion - don't use MY_AOE in single target!
+  }
+  // more analysis on number targets hit...
+}
+```
+
+### Get extra energy used ###
+Consider the hypothetical ability ANGRY_CHOMP, which consumes up to 25 extra energy in exchange for more damage. The correct play is to always use the full amount of extra energy, and we want to highlight bad casts in the timeline. Unfortunately, the extra energy consumption isn't in the CastEvent, it's in a separate DrainEvent.
+
+Normalizer:
+```ts
+const EVENT_LINKS: EventLink[] = [
+  {
+    linkRelation: ADDITIONAL_ENERGY_USED,
+    linkingEventId: SPELLS.ANGRY_CHOMP.id,
+    linkingEventType: EventType.Cast,
+    referencedEventId: SPELLS.ANGRY_CHOMP.id,
+    referencedEventType: EventType.Drain,
+    anyTarget: true, // the drain targets the player, the cast targets an enemy
+    forwardBufferMs: BUFFER_MS,
+    backwardBufferMs: BUFFER_MS,
+  },
+];
+
+class AngryChompDrainLinkNormalizer extends EventLinkNormalizer {
+  constructor(options: Options) {
+    super(options, EVENT_LINKS);
+  }
+}
+
+export function getAdditionalEnergyUsed(event: CastEvent): number {
+  const events: AnyEvent[] = GetRelatedEvents(event, ADDITIONAL_ENERGY_USED);
+  return events.length === 0 ? 0 : -(events[0] as DrainEvent).resourceChange;
+}
+```
+
+Analyzer:
+```ts
+...
+
+onAngryChompCast(event: CastEvent) {
+  const extraEnergy = getAdditionalEnergyUsed(event);
+  if (extraEnergy < MAX_EXTRA_ENERGY) {
+    event.meta = ... // mark cast bad and fill in reason
+  }
+}
+```
