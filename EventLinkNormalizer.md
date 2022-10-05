@@ -2,7 +2,7 @@ This page is intended for people who already have some experience developing for
 
 ## The problem ##
 
-Sometimes in order to completely analyze a situation, we want to simultaneously look at multiple related events - for example a CastEvent, the DamageEvent that it caused, and a RemoveBuffEvent for the proc it consumed. Unfortunately, Analyzers are based on an 'event listener' system, so we are only ever handed one event at a time. Traditionally, this might be done by saving recent events that fit the pattern, and checking for timestamp proximity something like this:
+Sometimes in order to completely analyze a situation, we want to simultaneously look at multiple related events - for example a CastEvent, the DamageEvent that it caused, and a RemoveBuffEvent for the proc it consumed. However, Analyzers are based on an 'event listener' system, so we must handle one event at a time. Traditionally, this might be done by saving recent events that fit the pattern, and checking for timestamp proximity something like this:
 ```ts
 lastCast: CastEvent | undefined;
 lastProcConsume: RemoveBuffEvent | undefined;
