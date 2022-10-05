@@ -90,6 +90,7 @@ const EVENT_LINKS: EventLink[] = [
     linkingEventType: EventType.Damage,
     forwardBufferMs: BUFFER_MS,
     backwardBufferMs: BUFFER_MS,
+    anyTarget: true, // remove buff targets the player, damage targets the enemy
   },
 ];
 
