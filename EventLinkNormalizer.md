@@ -9,9 +9,12 @@ lastProcConsume: RemoveBuffEvent | undefined;
 
 constructor(options: Options) {
   super(options);
-  this.addEventListener(Events.damage.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_DAMAGE), this.onDamageMyAbility);
-  this.addEventListener(Events.cast.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_CAST), this.onCastMyAbility);
-  this.addEventListener(Events.removebuff.by(SELECTED_PLAYER).spell(SPELLS.MY_PROC), this.onRemoveBuffMyAbility);
+  this.addEventListener(Events.damage.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_DAMAGE), 
+      this.onDamageMyAbility);
+  this.addEventListener(Events.cast.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_CAST),
+      this.onCastMyAbility);
+  this.addEventListener(Events.removebuff.by(SELECTED_PLAYER).spell(SPELLS.MY_PROC),
+      this.onRemoveBuffMyAbility);
 }
 
 onCastMyAbility(event) {
@@ -27,7 +30,7 @@ onDamageMyAbility(event) {
   const timestamp = event.timestamp;
   const usedProc = this.lastProcConsume && this.lastProcConsume.timestamp + BUFFER_MS > timestamp;
 
-  // Do analysis with lastCast, the usedProc boolean, and the damage event ...
+  // We now have the DamageEvent, CastEvent, and whether there was a proc - DO ANALYSIS HERE
 }
 ```
 The first problem with this is the assumption that the cast and proc consumption will happen before the damage - in fact when multiple events happen at roughly the same time, they can happen in virtually any order. This would typically be solved with an `EventOrderNormalizer` which rearranges the event stream to ensure the events happen in an order to make analysis consistent: 
@@ -111,14 +114,15 @@ Analyzer:
 ```ts
 constructor(options: Options) {
   super(options);
-  this.addEventListener(Events.damage.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_DAMAGE), this.onDamageMyAbility);
+  this.addEventListener(Events.damage.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_DAMAGE),
+      this.onDamageMyAbility);
 }
 
 onDamageMyAbility(event) {
   const usedProc = consumedProc(event);
   const hardcast = getHardcast(event);
 
-  // Do analysis with hardcast, the usedProc boolean, and the damage event ...
+  // We now have the DamageEvent, CastEvent, and whether there was a proc - DO ANALYSIS HERE
 }
 ```
 
