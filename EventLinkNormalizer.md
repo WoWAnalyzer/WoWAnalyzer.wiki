@@ -7,6 +7,13 @@ Sometimes in order to completely analyze a situation, we want to simultaneously 
 lastCast: CastEvent | undefined;
 lastProcConsume: RemoveBuffEvent | undefined;
 
+constructor(options: Options) {
+  super(options);
+  this.addEventListener(Events.damage.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_DAMAGE), this.onDamageMyAbility);
+  this.addEventListener(Events.cast.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_CAST), this.onCastMyAbility);
+  this.addEventListener(Events.removebuff.by(SELECTED_PLAYER).spell(SPELLS.MY_PROC), this.onRemoveBuffMyAbility);
+}
+
 onCastMyAbility(event) {
   this.lastCast = event;
 }
@@ -23,7 +30,7 @@ onDamageMyAbility(event) {
   // Do analysis with lastCast, the usedProc boolean, and the damage event ...
 }
 ```
-The first problem with this is the assumption that the cast and proc consumption will happen before the damage - in fact when multiple events happen at roughly the same time, they can happen in virtually any order. This would typically be solved with an `EventOrderNormalizer` which rearranges the event stream to ensure the events happen in the required order: 
+The first problem with this is the assumption that the cast and proc consumption will happen before the damage - in fact when multiple events happen at roughly the same time, they can happen in virtually any order. This would typically be solved with an `EventOrderNormalizer` which rearranges the event stream to ensure the events happen in an order to make analysis consistent: 
 ```ts
 const EVENT_ORDERS: EventOrder[] = [
   {
@@ -48,9 +55,11 @@ class MyAbilityNormalizer extends EventOrderNormalizer {
   }
 }
 ```
-Doing reordering has problems of its own - it messes with the strict linear progression of timestamps, multiple reorder normalizers can potentially interfere with each other (one normalizer's reorder "undoes" the work of another in specific conditions, this has happened before), and there are also dependency issues because it might not be clear from the Analyzer that it depends on the EventOrderNormalizer to function correctly.
-
-Another problem is that this solution can scale poorly and often gets unmanageable as multi-event analyses get more complex.
+Doing reordering has problems of its own however
+* It messes with the strict linear progression of timestamps, causing possible esoteric bugs in modules that use `this.owner.timestamp`
+* Reordering can scale poorly and often gets unmanageable as multi-event analyses get more complex.
+* Multiple reorder normalizers can potentially interfere with each other (one normalizer's reorder "undoes" the work of another in specific conditions - this has happened before)
+* It might be clear now that the normalizer and analyzer are tied together, but that relation isn't explicit. On its own, it's not clear _why_ the Normalizer is reordering events. On its own, it's not clear that the Analyzer _relies_ on a specific order.
 
 ## The solution ##
 
@@ -98,8 +107,13 @@ export function consumedProc(event: DamageEvent): boolean {
 }
 ```
 
-Module:
+Analyzer:
 ```ts
+constructor(options: Options) {
+  super(options);
+  this.addEventListener(Events.damage.by(SELECTED_PLAYER).spell(SPELLS.MY_ABILITY_DAMAGE), this.onDamageMyAbility);
+}
+
 onDamageMyAbility(event) {
   const usedProc = consumedProc(event);
   const hardcast = getHardcast(event);
@@ -108,4 +122,4 @@ onDamageMyAbility(event) {
 }
 ```
 
-Note that the analyzer module can now focus entirely on the analysis, and doesn't have to keep track of a lot of state. Also notice that the module is now explicitly tied by dependency to the EventLinkNormalizer because of its use of `consumedProc` and `getHardcast`.
+Note that the Analyzer can now focus entirely on the analysis, and doesn't have to keep track of a lot of state. Also notice that the module is now explicitly tied by dependency to the EventLinkNormalizer because of its use of `consumedProc` and `getHardcast`.
