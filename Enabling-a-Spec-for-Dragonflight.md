@@ -23,13 +23,13 @@ If a spell used to be baseline, but is now a talent you'll need to replace uses 
 
 Typically, the process for fixing an analyzer that uses what is are now talents is:
 
-1. Add an `import talents from 'common/TALENTS/<className>';` line
-2. Replace uses of `SPELLS.MY_SPELL` with `talents.MY_SPELL_TALENT` (or `talents.MY_SPELL_SPEC_TALENT`).
+1. Add an `import TALENTS from 'common/TALENTS/<className>';` line
+2. Replace uses of `SPELLS.MY_SPELL` with `TALENTS.MY_SPELL_TALENT` (or `TALENTS.MY_SPELL_SPEC_TALENT`).
 3. If the talent is optional, you may also want to modify the `constructor` to set `this.active = false` when the talent is missing. For example:
 ```tsx
 class MySpell extends Analyzer {
   constructor(options: Options) {
-    this.active = this.selectedCombatant.hasTalent(talents.MY_SPELL_TALENT);
+    this.active = this.selectedCombatant.hasTalent(TALENTS.MY_SPELL_TALENT);
   }
 
   // ... more code here ...
