@@ -5,7 +5,44 @@ Due to the enormous changes to the talent system in Dragonflight, all specs from
 # Part 1: Enabling the Spec
 
 1. Remove the `exclude` lines for your spec & class from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/tsconfig.json)
-2. Un-comment the `import` / `export` lines for your spec in [`src/parser/index.ts`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/parser/index.ts)
+2. Remove the `files` line for your spec from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/tsconfig.json)
+3. Uncomment the `CHANGELOG` import in your spec's `CONFIG` file and update the `changelog` key to use it.
+4. Uncomment the `parser` key in your spec's `CONFIG` file.
+
+For example, the `CONFIG` file will start looking like this:
+
+```tsx
+// import CHANGELOG from './CHANGELOG';
+
+export default {
+  // ...
+  changelog: [],
+  // The CombatLogParser class for your spec.
+  // parser: () =>
+  //   import('./CombatLogParser' /* webpackChunkName: "UnholyDeathKnight" */).then(
+  //     (exports) => exports.default,
+  //   ),
+  // ...
+};
+```
+
+After updating, it should look like this:
+
+```tsx
+import CHANGELOG from './CHANGELOG';
+
+export default {
+  // ...
+  changelog: CHANGELOG,
+  // The CombatLogParser class for your spec.
+  parser: () =>
+    import('./CombatLogParser' /* webpackChunkName: "UnholyDeathKnight" */).then(
+      (exports) => exports.default,
+    ),
+  // ...
+};
+```
+
 
 This will cause your local copy of WoWA to begin to parse and run code for the spec. However, it is likely to throw many, many errors about missing or invalid talent `import`s. These `import`s either need to be fixed (if the spell still exists and functions the same) or deleted (if the spell is no longer in the game, or now does something different).
 
