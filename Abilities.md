@@ -77,6 +77,9 @@ Whether having access to the spell is undetectable in the combat log. This makes
 ### `timelineSortIndex` : `number`
 You can use this property to determine the position of the ability on the timeline. The lower the number the higher on the timeline it will be displayed.
 
+### `damageSpellIds` : `number[]`
+You can use this property to fabricate casts for abilities that were pre-cast. The provided array should include IDs for the damage portion(s) of the spell.  This should be used for abilities that are commonly used or cast before the boss is actually damaged.
+
 # How to configure the spell cooldown durations properly
 
 To achieve proper spell cooldown durations you need to set the correct `cooldown` value for all your spells, and ensure all Haste buffs are accounted for properly.
