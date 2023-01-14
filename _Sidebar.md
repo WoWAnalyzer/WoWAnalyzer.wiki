@@ -2,6 +2,7 @@
 * Dragonflight
   * [Enabling a Spec for Dragonflight](Enabling-a-Spec-for-Dragonflight)
 * [Classic WotLK](Classic-WotLK)
+  * [Specs](Classic-WotLK#specs)
 * Testing
   * [Setting up Integration Tests](Integration-Tests)
 * [Types of Combat Log Events](Combat-Log-Events)
