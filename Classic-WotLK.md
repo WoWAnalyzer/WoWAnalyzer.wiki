@@ -62,6 +62,7 @@ This repo has [template specs][3] for Classic. To add a spec:
 - Copy the appropriate spec type folder to the [class folder][4] you are adding.
 - Rename the folder to the spec name.
 - Go through each file in the template folder and make updates as indicated.
+- Add spells to the `Abilities.ts` file.
 
 #### EXAMPLE
 
@@ -70,6 +71,16 @@ Adding the `Fire Mage` spec:
 - Copy the [caster][5] folder to the [mage][6] folder.
 - Rename the folder to `fire`.
 - Update the template files:
+
+`src\analysis\classic\mage\fire\CONFIG.tsx`
+```tsx
+exampleReport: '/report/<UPDATE_THIS>',
+
+spec: SPECS.CLASSIC_MAGE_FIRE, // UPDATE THIS
+
+// Update ClassicCasterSpec -> Example: ClassicFireMage
+import('./CombatLogParser' /* webpackChunkName: "ClassicCasterSpec" */).then(
+```
 
 `src\analysis\classic\mage\fire\modules\checklist\Component.tsx`
 ```tsx
