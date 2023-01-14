@@ -17,11 +17,12 @@ Before adding a spec, make sure the [class spells][2] are added and up to date i
 ```tsx
 /**
  * All WotLK Hunter spells (including talent spells) go here.
- * You need to do this manually by opening a WCL report and clicking the icons of spells
- * to open the relevant Wowhead page. Here, you can get the icon name by clicking the icon,
- * copy the name of the spell, and the ID is in the URL.
- * You can access these entries like other entries in the spells files by importing
- * `common/SPELLS/classic` and using the assigned property on the SPELLS object.
+ * You need to do this manually by opening a WCL report and clicking
+ * the icons of spells to open the relevant Wowhead page. Here, you
+ * can get the icon name by clicking the icon, copy the name of the
+ * spell, and the ID is in the URL. You can access these entries like
+ * other entries in the spells files by importing `common/SPELLS/classic`
+ * and using the assigned property on the SPELLS object.
  * Please try to avoid abbreviating properties.
  */
 
@@ -37,11 +38,9 @@ const spells = spellIndexableList({
     icon: 'ability_hunter_snipershot',
     lowRanks: [14325, 14324, 14323, 1130],
   },
-
   // ---------
   // TALENTS
   // ---------
-
   BESTIAL_WRATH: {
     id: 19574,
     name: 'Bestial Wrath',
@@ -52,5 +51,21 @@ const spells = spellIndexableList({
 export default spells;
 ```
 
+## Specs
+
+Classic WotLK doesn't have "traditional" specs like Retail so Classic specs are named after the talent tree with the most point allocation.
+
+### Add a Spec
+
+This repo has [template specs][3] for Classic. To add a spec:
+
+- Copy the appropriate spec type folder to the [class folder][4] you are adding. For example, if you wanted to add `Fire Mage`, copy the [caster][5] folder to the [mage][6] folder.
+- Rename the folder to the spec name.
+- Go through each file in the template folder and make updates as indicated.
+
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
+[3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/_templates
+[4]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic
+[5]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/_templates/caster
+[6]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/mage
