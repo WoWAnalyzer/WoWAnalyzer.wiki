@@ -12,7 +12,7 @@ Follow the instructions in this [repo's README][1] to clone and install the repo
 
 ## Class Spells
 
-Before adding a spec, make sure the [class spells][2] are added and up to date in repo. To create a new class spells file, copy an existing file and follow the instructions in the file to update it.
+Before adding a spec, make sure the [class spells][2] are added and up to date in repo. To create a new class file, copy an existing file and follow the instructions in the file to update it.
 
 ## Specs
 
@@ -22,7 +22,7 @@ Classic WotLK doesn't have "traditional" specs like Retail so Classic specs are 
 
 This repo has [template specs][3] for Classic. To add a spec:
 
-- Copy the appropriate spec type folder to the [class folder][4] you are adding.
+- Copy the appropriate [template spec folder][3] to the [class folder][4] you are adding.
 - Rename the folder to the spec name.
 - Go through each file in the template folder and make updates as indicated.
 - Add spells to `Abilities.ts`.
