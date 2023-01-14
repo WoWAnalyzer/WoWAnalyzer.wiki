@@ -25,7 +25,8 @@ This repo has [template specs][3] for Classic. To add a spec:
 - Copy the appropriate spec type folder to the [class folder][4] you are adding.
 - Rename the folder to the spec name.
 - Go through each file in the template folder and make updates as indicated.
-- Add spells to the `Abilities.ts` file.
+- Add spells to `Abilities.ts`.
+- Add the new spec to `src\parser\index.ts`.
 
 #### EXAMPLE
 
@@ -96,6 +97,19 @@ class Abilities extends CoreAbilities {
     ];
   }
 }
+```
+
+- Add the new spec to `src\parser\index.ts`:
+
+`src\parser\index.ts`
+```tsx
+import ClassicMageFire from 'analysis/classic/mage/fire';
+
+const configs: Config[] = [
+...
+  ClassicMageFire,
+...
+];
 ```
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
