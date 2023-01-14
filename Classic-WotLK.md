@@ -12,7 +12,7 @@ Follow the instructions in this [repo's README][1] to clone and install the repo
 
 ## Class Spells
 
-Before adding a spec, make sure the [class spells][2] are added and up to date in repo. To create a new class file, copy an existing file and follow the instructions in the file to update it.
+Before adding a spec, make sure the [class spells][2] are added and up to date. To create a new class file, copy an existing file and follow the instructions in the file to update it.
 
 ## Specs
 
