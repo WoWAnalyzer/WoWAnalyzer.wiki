@@ -1,0 +1,56 @@
+ <img align="right" src="https://user-images.githubusercontent.com/65823478/212443050-2116a1ef-6357-4cb0-aa98-2d273cebd987.png" width="250px" />
+
+## Overview
+
+WoWAnalyzer provides support for Classic WotLK to the extent the information is available in Blizzard's logs.
+
+WoWAnalyzer relies on volunteer contributors to add and maintain specs. If you or someone you know is interested in contributing, see the information below.
+
+## Setup
+
+Follow the instructions in this [repo's README][1] to clone and install the repo.
+
+## Class Spells
+
+Before adding a spec, make sure the [class spells][2] are added and up to date in repo. For example:
+
+```tsx
+/**
+ * All WotLK Hunter spells (including talent spells) go here.
+ * You need to do this manually by opening a WCL report and clicking the icons of spells
+ * to open the relevant Wowhead page. Here, you can get the icon name by clicking the icon,
+ * copy the name of the spell, and the ID is in the URL.
+ * You can access these entries like other entries in the spells files by importing
+ * `common/SPELLS/classic` and using the assigned property on the SPELLS object.
+ * Please try to avoid abbreviating properties.
+ */
+
+import { spellIndexableList } from '../Spell';
+
+const spells = spellIndexableList({
+  // --------
+  // SHARED
+  // --------
+  HUNTERS_MARK: {
+    id: 53338,
+    name: "Hunter's Mark",
+    icon: 'ability_hunter_snipershot',
+    lowRanks: [14325, 14324, 14323, 1130],
+  },
+
+  // ---------
+  // TALENTS
+  // ---------
+
+  BESTIAL_WRATH: {
+    id: 19574,
+    name: 'Bestial Wrath',
+    icon: 'ability_druid_ferociousbite',
+  },
+});
+
+export default spells;
+```
+
+[1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
+[2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
