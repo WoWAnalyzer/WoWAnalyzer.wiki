@@ -97,6 +97,44 @@ import('./CombatLogParser' /* webpackChunkName: "ClassicCasterSpec" */).then(
 <SpellLink id={SPELLS.FIRE_BLAST} /> or <SpellLink id={SPELLS.ICE_LANCE} />.
 ```
 
+- Add spells to the `Abilities.ts` file:
+
+`src\analysis\classic\mage\fire\modules\features\AlwaysBeCasting.tsx`
+```tsx
+class Abilities extends CoreAbilities {
+  spellbook() {
+    return [
+      // SPELLS ADDED HERE ARE DISPLAYED ON THE STATISTICS TAB
+      // LIST ALL SPELLS THAT COULD BE CAST DURING COMBAT BY THIS SPEC
+      // Rotational
+      {
+        spell: [SPELLS.FIREBALL.id, ...SPELLS.FIREBALL.lowRanks],
+        category: SPELL_CATEGORY.ROTATIONAL,
+        gcd: { base: 1500 },
+      },
+      // Rotational AOE
+
+      // Cooldowns
+      {
+        spell: [SPELLS.ICY_VEINS.id],
+        category: SPELL_CATEGORY.COOLDOWNS,
+        gcd: { base: 1500 },
+        cooldown: 180,
+      },
+      // Defensive
+
+      // Other spells (not apart of the normal rotation)
+
+      // Utility
+
+      // Pet Related
+
+      // Consumable
+    ];
+  }
+}
+```
+
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
 [3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/_templates
