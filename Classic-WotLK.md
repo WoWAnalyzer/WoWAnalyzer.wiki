@@ -59,9 +59,32 @@ Classic WotLK doesn't have "traditional" specs like Retail so Classic specs are 
 
 This repo has [template specs][3] for Classic. To add a spec:
 
-- Copy the appropriate spec type folder to the [class folder][4] you are adding. For example, if you wanted to add `Fire Mage`, copy the [caster][5] folder to the [mage][6] folder.
+- Copy the appropriate spec type folder to the [class folder][4] you are adding.
 - Rename the folder to the spec name.
 - Go through each file in the template folder and make updates as indicated.
+
+#### EXAMPLE
+
+Adding the `Fire Mage` spec:
+
+- Copy the [caster][5] folder to the [mage][6] folder.
+- Rename the folder to `fire`.
+- Update the template files:
+
+`src\analysis\classic\mage\fire\modules\checklist\Component.tsx`
+```tsx
+{/* UPDATE THE SPELLS BELOW */}
+<SpellLink id={SPELLS.FIRE_BLAST} /> or <SpellLink id={SPELLS.ICE_LANCE} />.
+
+{/* UPDATE THE ABILITIES BELOW */}
+<AbilityRequirement spell={SPELLS.ICY_VEINS.id} />
+```
+
+`src\analysis\classic\mage\fire\modules\features\AlwaysBeCasting.tsx`
+```tsx
+{/* UPDATE THE SPELLS BELOW */}
+<SpellLink id={SPELLS.FIRE_BLAST} /> or <SpellLink id={SPELLS.ICE_LANCE} />.
+```
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
