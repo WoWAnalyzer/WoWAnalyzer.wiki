@@ -32,6 +32,9 @@ import('./CombatLogParser' /* webpackChunkName: "ClassicCasterSpec" */).then(
 
 ### Add spells to the `Abilities.ts` file
 
+Load several reports / boss fights and check the console for these errors:<br />
+![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/b0fff2d2-b5e6-49df-9ee4-cc90bacc5296)
+
 `src\analysis\classic\mage\fire\modules\features\AlwaysBeCasting.tsx`
 ```tsx
 class Abilities extends CoreAbilities {
