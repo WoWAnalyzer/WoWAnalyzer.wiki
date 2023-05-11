@@ -34,7 +34,7 @@ This repo has [template specs][3] for Classic. To add a spec:
 
 After the initial spec is added, it may need adjusting. To improve a spec:
 
-#### Check the browser console errors
+#### Check for browser console errors
 
 Add missing spells to `Abilities.ts`<br />
 ![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/b0fff2d2-b5e6-49df-9ee4-cc90bacc5296)
