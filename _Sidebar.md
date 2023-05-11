@@ -3,6 +3,7 @@
   * [Enabling a Spec for Dragonflight](Enabling-a-Spec-for-Dragonflight)
 * [Classic WotLK](Classic-WotLK)
   * [Spec Example](Spec-Example)
+  * [GCD Errors](GCD-Errors)
 * Testing
   * [Setting up Integration Tests](Integration-Tests)
 * [Types of Combat Log Events](Combat-Log-Events)
