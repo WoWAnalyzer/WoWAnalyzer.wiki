@@ -8,14 +8,16 @@ An error message will display in the browser console, for example:<br />
 Investigate the reason for the issue by checking for haste buffs, GCD reductions, and spell modifiers.
 
 ### Haste Percent
-[Resolution for Icy Veins][1]
+- [Resolution for Icy Veins][1]
 
 ### Conditional Spells
-[Resolution for Cold Snap][2]
+- [Resolution for Cold Snap][2]
 
 ### GCD Reduction
-[Resolution for Unholy Presence][2]
+- [Resolution for Unholy Presence][3]
+- [Resolution for Molten Core][4]
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/analysis/classic/mage/shared/Haste.ts
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/analysis/classic/mage/shared/ColdSnap.tsx
 [3]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/analysis/classic/deathknight/shared/GlobalCooldown.ts
+[4]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/analysis/classic/warlock/shared/GlobalCooldown.ts
