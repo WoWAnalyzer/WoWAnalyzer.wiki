@@ -84,6 +84,21 @@ const configs: Config[] = [
 ];
 ```
 
+### Cleanup comments
+
+`src\analysis\classic\mage\fire\modules\checklist\Module.tsx`
+```
+// Spells
+// import SpellName from './modules/spells';
+
+...
+
+render() {
+...
+          // Spells
+          // spellName: this.spellName.uptimeSuggestionThresholds,
+```
+
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/_templates/caster
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/mage
