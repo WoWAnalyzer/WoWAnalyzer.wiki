@@ -39,7 +39,7 @@ After the initial spec is added, it may need adjusting. To improve a spec:
 Add missing spells to `Abilities.ts`<br />
 ![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/b0fff2d2-b5e6-49df-9ee4-cc90bacc5296)
 
-GCD errors<br />
+Investigate GCD errors<br />
 ![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/a12874fe-fe56-4c31-a875-27667c0f28d7)
 
 
