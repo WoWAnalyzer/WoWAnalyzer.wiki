@@ -19,7 +19,7 @@ Investigate the reason for the issue by checking for haste buffs, GCD reductions
 
 ## Known Issues
 
-- Wrath of Air Totem provides 5% spell haste but the buff is not recorded by Blizzard's logs.
+- Wrath of Air Totem provides 5% spell haste but is not visible on players in Blizzard's logs.
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/analysis/classic/mage/shared/Haste.ts
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/analysis/classic/mage/shared/ColdSnap.tsx
