@@ -28,7 +28,7 @@ This repo has Checklist [template specs][3] for Classic. To add a spec:
 - Add spells to `Abilities.ts`.
 - Add the new spec to `src\parser\index.ts`.
 
-[Spec Example ->](Spec-Example)
+[**Spec Example ->**](Spec-Example)
 
 ### Update
 
@@ -41,6 +41,8 @@ Add missing spells to `Abilities.ts`<br />
 
 Investigate GCD errors<br />
 ![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/a12874fe-fe56-4c31-a875-27667c0f28d7)
+
+[**More info on GCD Errors ->**](GCD-Errors)
 
 ## Guides
 
