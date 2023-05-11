@@ -44,7 +44,7 @@ Investigate GCD errors<br />
 
 ## Guides
 
-For general information on the "Guides" format. See the comments section of the [Guide Module][5].
+For general information on the "Guide" format. See the comments section of the [Guide Module][5].
 
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
