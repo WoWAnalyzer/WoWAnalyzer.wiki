@@ -18,7 +18,7 @@ Before adding a spec, make sure the [class spells][2] are added and up to date. 
 
 Classic WotLK doesn't have "traditional" specs like Retail so Classic specs are named after the talent tree with the most point allocation.
 
-### Add a Spec
+### Add
 
 This repo has [template specs][3] for Classic. To add a spec:
 
@@ -29,6 +29,19 @@ This repo has [template specs][3] for Classic. To add a spec:
 - Add the new spec to `src\parser\index.ts`.
 
 [Spec Example ->](Spec-Example)
+
+### Update
+
+After the initial spec is added, it may need adjusting. To improve a spec:
+
+#### Check the browser console errors
+
+Add missing spells to `Abilities.ts`<br />
+![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/b0fff2d2-b5e6-49df-9ee4-cc90bacc5296)
+
+GCD errors<br />
+![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/a12874fe-fe56-4c31-a875-27667c0f28d7)
+
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
