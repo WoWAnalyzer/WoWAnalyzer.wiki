@@ -20,7 +20,7 @@ Classic WotLK doesn't have "traditional" specs like Retail so Classic specs are 
 
 ### Add
 
-This repo has [template specs][3] for Classic. To add a spec:
+This repo has Checklist [template specs][3] for Classic. To add a spec:
 
 - Copy the appropriate [template spec folder][3] to the [class folder][4] you are adding.
 - Rename the folder to the spec name.
@@ -42,8 +42,13 @@ Add missing spells to `Abilities.ts`<br />
 Investigate GCD errors<br />
 ![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/a12874fe-fe56-4c31-a875-27667c0f28d7)
 
+## Guides
+
+For general information on the "Guides" format. See the comments section of the [Guide Module][5].
+
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
 [3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/_templates
 [4]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic
+[5]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/interface/guide/index.tsx
