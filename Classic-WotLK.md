@@ -46,10 +46,13 @@ Investigate GCD errors<br />
 
 ## Guides
 
-[**Info on Guides ->**](Guides)
+For general information on the "Guide" format. See the comments section of the [Guide Module][5].
+
+[**More info on Guides ->**](Guides)
 
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
 [2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
 [3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/_templates
 [4]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic
+[5]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/interface/guide/index.tsx
