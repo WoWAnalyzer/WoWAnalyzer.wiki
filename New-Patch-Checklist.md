@@ -12,6 +12,8 @@ While WoWAnalyzer should (mostly) work without any updates for a new tier, there
 
 # Bumping the Patch Version
 
+- [ ] Add patch to [`interface/report/PATCHES`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/interface/report/PATCHES.ts)
+- [ ] Add patch to [`parser/Config`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/src/parser/Config.ts)
 - [ ] Bump the game version in [`game/VERSIONS`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/shadowlands/src/game/VERSIONS.ts)
 - [ ] Check with active contributors for each spec to see if a compatibility bump is okay.
 
