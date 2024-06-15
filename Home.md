@@ -47,7 +47,7 @@ These all have years of development behind them, so they have a lot of features 
 - Havoc focuses on maximizing debuff and cooldown windows, as well as general uptime
 - BM Hunter is an uptime spec with many cooldown reset procs (not all of which can be tracked, unfortunately) 
 
-And don't forget: **ask questions!** Posting in `#development` in Discrod is a good way to get pointers and examples.
+And don't forget: **ask questions!** Posting in `#development` in Discord is a good way to get pointers and examples.
 
 # Sharing your changes
 
