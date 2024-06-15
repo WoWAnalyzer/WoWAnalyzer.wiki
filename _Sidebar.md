@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Core Tools Everyone Should Know](Core-Tools-Everyone-Should-Know)
-* Dragonflight
-  * [Enabling a Spec for Dragonflight](Enabling-a-Spec-for-Dragonflight)
+* [Enabling a Spec](Enabling-a-Disabled-Spec)
+* [Updating the Spellbook](Updating-the-Spellbook)
 * [Classic WotLK](Classic-WotLK)
   * [Spec Example](Spec-Example)
   * [GCD Errors](GCD-Errors)

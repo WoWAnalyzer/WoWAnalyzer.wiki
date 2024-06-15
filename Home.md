@@ -6,54 +6,46 @@
 
 If you have any questions the WoWAnalyzer Discord is the place to ask: https://wowanalyzer.com/discord
 
-## Your First Contribution
+## Getting Started
 
-Working on your first Pull Request? You can learn how from this *free* series, [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github).
-
-## Contributing code
+Contributing to WoWA involves writing or editing code for the project. If you've never coded before, don't let that stop you! We have several long-time contributors that got their start coding on WoWA!
 
 ### Setting up a local environment
 
-Installation instructions can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/shadowlands/README.md]]. It's a one-time thing and pretty quick.
+Your first step is going to be setting up a local development environment.
 
-### About the programming language
+Detailed information can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md]]. It's a one-time thing and pretty quick.
 
-If you're new to ES6, React or JSX, the [[About the programming language|About-the-programming-language]] is a good introduction.
+If you've never coded in JS/TS before and aren't sure what editor to use, [VS Code](https://code.visualstudio.com/) is easy to set up and works well.
 
-### The WoWAnalyzer framework
+### Getting Started
 
-To learn more about our framework visit the [[The WoWAnalyzer framework|The-WoWAnalyzer-framework]] page. Alternatively, you can go through the existing source with "find in files" and learn by examples or talk to us on Discord for shortcuts on how to approach what you want to do.
+The first thing to do is to make sure that your spec is enabled. If you can't load analysis for it, it is probably disabled. [[Follow these instructions|Enabling-a-Disabled-Spec]] to enable a spec.
 
-### Spec specific work
+After that, you'll want to [[Update the Spellbook|Updating-the-Spellbook]] for your spec to make sure that all the core analysis works.
 
-You don't need to to do anything special to add something for a spec. The real issue preventing specs from being developed is that in order to add a spec, you need to have the following 3 properties:
-1. Know the spec well enough to create something useful
-2. Know how to program well enough to implement the analysis
-3. Have the time and motivation to do it
-
-We have worked hard to provide you with many tools to make step 2 as easy as possible. Things such as calculating the downtime (Always Be Casting) and Cast Efficiency have been worked out so that it's a matter of only a few lines of configuration code to get them to work, but more advanced analysis such as the gains from a spec's specific mastery usually require custom code. But you don't worry about that yet; start small.
-
-If you're looking for something to add to your spec you can check the issue list or check if your spec needs anything of the following:
-* Add something that can not be analyzed, and that people are interested in (e.g. the value of your mastery)
-* Add suggestions for common issues
-    * Look at what other people look for when analyzing logs, and copy that analysis into the analyzer with appropriate suggestions
-* Tune suggestion thresholds to give better advice (on-going)
-* Add modules for trait performance
-* Configure the cooldown tracker
-* Fix issues with the GCD and cooldowns for the timeline (see your browser's console)
-
-The most useful things to do are to add information that isn't yet easily available and to fine-tune the suggestions so that they give the best possible recommendations to people.
+Then you can start adding custom analysis and new features. You should take a look at the [[core tools|Core-Tools-Everyone-Should-Know]] to help make that happen.
 
 # Editing
 
 Make a feature branch `git checkout -b my-new-feature`. Start small. Try changing something to see things change (your browser should refresh automatically after automatically recompiling). If you verified everything is working, you're ready to go to the real stuff.
 
-Looking into the Holy Paladin implementation is a great way to find out how to do things. This spec is usually the most up-to-date with the best practices in this project.
+There are a few specs that are very consistently actively maintained:
 
-How to develop parts of the app is further explained in the following files:
-- [[a-new-module.md|Making-a-module]]: Information on how to create a module.
+- Brewmaster / Mistweaver Monk
+- Havoc / Vengeance Demon Hunter
+- Restoration / Feral Druid
+- Beast Mastery Hunter
 
-Continue reading below for more general contribution information.
+These all have years of development behind them, so they have a lot of features that can be examples for other spec analysis. They also cover many different play patterns:
+
+- Brewmaster has lots of cooldown reduction effects as part of its core kit
+- Resto and Mistweaver have lots of HoT effects to track, as well as healing "ramps" to evaluate
+- Feral Druid has a mix of DoTs and builder/spender play
+- Havoc focuses on maximizing debuff and cooldown windows, as well as general uptime
+- BM Hunter is an uptime spec with many cooldown reset procs (not all of which can be tracked, unfortunately) 
+
+And don't forget: **ask questions!** Posting in `#development` in Discrod is a good way to get pointers and examples.
 
 # Sharing your changes
 
@@ -67,7 +59,7 @@ Remember to update the changelog if the changes made will be noticed by users.
 
 We work on this project on a voluntary basis with busy schedules. Some days we have a lot of time available to work on it, other days we are very limited. This can lead to slower PR review times, so please bear with us. Our goal is to respond to small PRs within 24 hours, and anything else within 48 hours. Large or complex PRs may take longer to be reviewed as we wish to be thorough. We strive to never leave an action required on our end for more than 7 days. If you haven't heard anything by then, feel free to ping us as you deem appropriate.
 
-If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS](/WoWAnalyzer/WoWAnalyzer/blob/shadowlands/src/CONTRIBUTORS.ts) file.
+If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS](/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/src/CONTRIBUTORS.ts) file.
 
 <table align="center">
   <tr>
@@ -75,9 +67,3 @@ If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS
     <td>Please make small Pull Requests. One pull request per feature is preferred, which generally means 1 module per PR. Larger PRs may take a longer time to be reviewed and merged.</td>
   </tr>
 </table>
-
-# Code review
-
-Our code review guidelines can be found [[here|Code-review]]. TL;DR: Fix errors in the `yarn start` window, make sure your code is maintainable and doesn't have anything that could result in a bug or incorrect results.
-
-It often helps to do a review pass on your own code after submitting a review. Fix things that you think are weird in hindsight, or leave a comment to explain certain choices (consider a comment in the code before placing one on GitHub).
