@@ -342,9 +342,11 @@ If the spec you're working on still has Checklist support, you can find these in
 
 In the top-right corner of the About tab, there are two links: "View all events" and "View debug info".
 
+<img src="./img/about-page-links.png" alt="A preview of the About page showing where the links are located" />
+
 ## Events View
 
-TODO IMAGE
+<img src="./img/events-view.png" alt="The events view for a log, showing detailed event data." />
 
 The Events view shows all events that were loaded for analysis. This view is mostly self-explanatory, but there are a couple of useful features to know:
 
@@ -353,7 +355,7 @@ The Events view shows all events that were loaded for analysis. This view is mos
 
 ## Debug Annotations
 
-TODO IMAGE
+<img src="./img/debug-info-supported-spec.png" alt="The debug view for a supported spec, showing mostly green dots indicating supported spells and a few yellow dots indicating unknown spells." />
 
 The debug annotations view shows all debug annotations from all loaded analyzers. The core `SpellUsable` analyzer produces annotations even if you don't add any yourself.
 
