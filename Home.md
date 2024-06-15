@@ -28,7 +28,9 @@ Then you can start adding custom analysis and new features. You should take a lo
 
 # Editing
 
-Make a feature branch `git checkout -b my-new-feature`. Start small. Try changing something to see things change (your browser should refresh automatically after automatically recompiling). If you verified everything is working, you're ready to go to the real stuff.
+We recommend that you work on a *feature branch* off of the main branch (which is named after the latest Retail expansion). Your `git` tool should be able to create this. 
+
+Start small. Try changing something to see things change (your browser should refresh automatically after automatically recompiling). If you verified everything is working, you're ready to go to the real stuff.
 
 There are a few specs that are very consistently actively maintained:
 
