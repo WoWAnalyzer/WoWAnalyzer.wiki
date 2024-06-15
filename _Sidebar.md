@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Core Tools Everyone Should Know](Core-Tools-Everyone-Should-Know)
 * Dragonflight
   * [Enabling a Spec for Dragonflight](Enabling-a-Spec-for-Dragonflight)
 * [Classic WotLK](Classic-WotLK)
@@ -14,11 +15,3 @@
   * [Code Review](Code-Review)
   * [About the programming language](About-the-programming-language)
   * [Style Guide](Style-guide)
-  * [The WoWAnalyzer Framework](The-WoWAnalyzer-framework)
-* Pending Updates
-  * Module
-    * [Making a Module](Making-a-module)
-    * [Module Output](Module-output)
-    * [Abilities](Abilities)
-    * [Checklist](Checklist)
-    * [Death Recap](Death-recap)
