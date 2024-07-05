@@ -289,9 +289,7 @@ If you're adding support for a new channeled spell, this should be your first pl
 - The `Guide`
 - The `Checklist`
 
-The `Guide` is newer, but currently involves more development work to set up. The `Checklist` is already set up for many specs (and will be easier to get started with), but is more limited.
-
-We are currently working on transitioning older, unmaintained specs over to a common Guide format but this work is incomplete.
+If you are turning on a spec for the first time (or the first time in a while), you should probably start by using the `FoundationGuide` template to turn on the guide frontmatter (see below).
 
 ## The Guide
 
@@ -325,6 +323,19 @@ const config: Config = {
   guideDefault: true, // when true, make the Guide the default frontmatter
   guideOnly: false, // when true, don't show the option to view the Checklist
 };
+```
+
+### The Foundation Guide
+
+The foundation guide is a plug-and-play starter that runs off of the core ability/cooldown analyzers. To turn it on for a spec, just import it in the `CombatLogParser` and set it to be the `guide`:
+
+```ts
+import FoundationGuide from 'interface/guide/foundation/FoundationGuide';
+
+export default class CombatLogParser {
+  // ...
+  static guide = FoundationGuide;
+}
 ```
 
 ## The Checklist
