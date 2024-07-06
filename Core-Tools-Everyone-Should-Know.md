@@ -320,8 +320,11 @@ and configured in the spec `CONFIG`:
 ```ts
 const config: Config = {
   // ...
-  guideDefault: true, // when true, make the Guide the default frontmatter
-  guideOnly: false, // when true, don't show the option to view the Checklist
+  pages: {
+    overview: {
+      frontmatterType: 'guide', // or 'checklist'
+    },
+  },
 };
 ```
 
