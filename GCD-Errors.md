@@ -1,8 +1,8 @@
 ## Overview
 `GlobalCooldown` errors occur when the `expectedDuration` is < the time passed between the casting of 2 spells.
 
-An error message will display in the browser console, for example:<br />
-![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/a12874fe-fe56-4c31-a875-27667c0f28d7)
+Error messages are available in the Debuggin View, for example:<br />
+![image](https://github.com/user-attachments/assets/2acd0e14-3ee9-4079-8964-9617d53b51f9)
 
 ## Resolutions
 Investigate the reason for the issue by checking for haste buffs, GCD reductions, and spell modifiers.
