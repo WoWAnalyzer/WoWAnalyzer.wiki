@@ -2,7 +2,7 @@
 
 ## Overview
 
-WoWAnalyzer provides support for Classic WotLK to the extent the information is available in Blizzard's logs.
+WoWAnalyzer provides support for Classic WoQ to the extent the information is available in Blizzard's logs.
 
 WoWAnalyzer relies on volunteer contributors to add and maintain specs. If you or someone you know is interested in contributing, see the information below.
 
