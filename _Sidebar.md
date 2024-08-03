@@ -6,7 +6,7 @@
   * [Use Core Tools for Custom Analysis](Core-Tools-Everyone-Should-Know)
 * [[Classic WoW]]
 * Reference
-  * [Types of Combat Log Events](Combat-Log-Events)
+  * [[Combat Log Events]]
 * Tools & Features
   * [APL Checker](APLCheck)
 * Meta
