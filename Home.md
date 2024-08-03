@@ -21,10 +21,10 @@ First, set up a local development environment. Detailed information can be found
 Make sure the spec you want to work on is enabled. If you can't load analysis for it, it is probably disabled. [[Follow these instructions|Enabling-a-Disabled-Spec]] to enable a spec.
 
 ### 3) Update the Spellbook
-After the spec is enabled, [[Update the Spellbook|Updating-the-Spellbook]] for your spec to make sure that all the core analysis works.
+After the spec is enabled, [[Update the Spellbook|Updating-the-Spellbook]] for your spec and make sure the core analysis works.
 
 ### 4) Add Custom Analysis
-When the core analysis works, you can add custom analysis and new features. See the [[core tools|Core-Tools-Everyone-Should-Know]] more details.
+When the core analysis works, you can add custom analysis and new features. See the [[core tools|Core-Tools-Everyone-Should-Know]] for details.
 
 # Editing
 
