@@ -14,7 +14,7 @@ Before adding or updating a spec, make sure the [class spells][2] are up to date
 
 ## Specs
 
-Classic WoW doesn't have "traditional" specs like Retail so Classic specs are named after the talent tree with the most point allocation.
+Classic WoW has "traditional" specs like Retail (as of Cataclysm). Unfortunately, the exact talents chosen are not available in the Classic logs.
 
 ### Add
 
