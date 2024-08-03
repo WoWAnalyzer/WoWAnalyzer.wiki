@@ -1,11 +1,11 @@
 ## Overview
-`GlobalCooldown` errors occur when the `expectedDuration` is < the time passed between the casting of 2 spells.
+`GlobalCooldown` errors occur when the `expectedDuration` is less than the time passed between the casting of 2 spells.
 
 Error messages are available in the Debuggin View, for example:<br />
 ![image](https://github.com/user-attachments/assets/2acd0e14-3ee9-4079-8964-9617d53b51f9)
 
 ## Resolutions
-Investigate the reason for the issue by checking for haste buffs, GCD reductions, and spell modifiers.
+Investigate the reason for the issue by checking for haste buffs, GCD reductions, and spell modifiers (like talents or glyphs).
 
 ### Haste Percent
 - [Resolution for Icy Veins][1]
