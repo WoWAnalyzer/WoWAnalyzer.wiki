@@ -37,9 +37,7 @@ After the initial spec is added, update it so the Core Analysis works by using t
 
 ## Guides
 
-For general information on the "Guide" format. See the comments section of the [Guide Module][6].
-
-[**More info on Guides ->**](Guides)
+Guides are the new standard for Classic WoW going forward. Use the Foundation Guide templates when adding or updating a spec. For general information on the "Guide" format, see the comments section of the [Guide Module][6].
 
 
 [1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md
