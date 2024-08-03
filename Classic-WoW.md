@@ -1,5 +1,3 @@
- <img align="right" src="https://user-images.githubusercontent.com/65823478/212443050-2116a1ef-6357-4cb0-aa98-2d273cebd987.png" width="250px" />
-
 ## Overview
 
 WoWAnalyzer provides support for Classic WoQ to the extent the information is available in Blizzard's logs.
