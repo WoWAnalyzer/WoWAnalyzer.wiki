@@ -1,3 +1,4 @@
+## Overview
 A lot of the analysis in WoWAnalyzer is built off of tracking the cooldowns of spells and abilities. The log does not communicate information about cooldowns, so we have to track that ourselves.
 
 To do that, every spec has a **Spellbook** in the `Abilities` module that defines every spell known by a player of the spec.
