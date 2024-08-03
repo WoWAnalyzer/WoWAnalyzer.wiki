@@ -1,8 +1,8 @@
 ## Overview
 
-WoWAnalyzer provides support for Classic WoQ to the extent the information is available in Blizzard's logs.
+WoWAnalyzer provides support for Classic WoW to the extent the information is available in Blizzard's logs.
 
-WoWAnalyzer relies on volunteer contributors to add and maintain specs. If you or someone you know is interested in contributing, see the information below.
+We rely on volunteer contributors to add and maintain specs. If you or someone you know is interested in contributing, see the information below.
 
 ## Setup
 
@@ -14,11 +14,11 @@ Before adding a spec, make sure the [class spells][2] are added and up to date. 
 
 ## Specs
 
-Classic WotLK doesn't have "traditional" specs like Retail so Classic specs are named after the talent tree with the most point allocation.
+Classic WoW doesn't have "traditional" specs like Retail so Classic specs are named after the talent tree with the most point allocation.
 
 ### Add
 
-This repo has Checklist [template specs][3] for Classic. To add a spec:
+This repo has Guide [template specs][3] for Classic. To add a spec:
 
 - Copy the appropriate [template spec folder][3] to the [class folder][4] you are adding.
 - Rename the folder to the spec name.
@@ -30,9 +30,7 @@ This repo has Checklist [template specs][3] for Classic. To add a spec:
 
 ### Update
 
-After the initial spec is added, it may need adjusting. To improve a spec:
-
-#### Check for browser console errors
+After the initial spec is added, it may need adjusting. To improve a spec use the [Debugging View][5]
 
 Add missing spells to `Abilities.ts`<br />
 ![image](https://github.com/WoWAnalyzer/WoWAnalyzer/assets/65823478/b0fff2d2-b5e6-49df-9ee4-cc90bacc5296)
@@ -44,13 +42,14 @@ Investigate GCD errors<br />
 
 ## Guides
 
-For general information on the "Guide" format. See the comments section of the [Guide Module][5].
+For general information on the "Guide" format. See the comments section of the [Guide Module][6].
 
 [**More info on Guides ->**](Guides)
 
 
-[1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/dragonflight/README.md
-[2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/common/SPELLS/classic
-[3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic/_templates
-[4]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/classic
-[5]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/interface/guide/index.tsx
+[1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md
+[2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/common/SPELLS/classic
+[3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/classic/_templates
+[4]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/classic
+[5]: https://github.com/WoWAnalyzer/WoWAnalyzer/wiki/Core-Tools-Everyone-Should-Know#debugging-views
+[6]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/interface/guide/index.tsx
