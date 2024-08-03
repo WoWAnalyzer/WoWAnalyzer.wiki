@@ -10,6 +10,5 @@
 * Tools & Features
   * [APL Checker](APLCheck)
 * Meta
-  * [Code Review](Code-Review)
   * [About the programming language](About-the-programming-language)
   * [Style Guide](Style-guide)
