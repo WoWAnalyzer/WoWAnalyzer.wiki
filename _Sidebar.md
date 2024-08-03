@@ -1,7 +1,8 @@
 * [Home](Home)
+* Getting Started
+  * [Enable a Spec](Enabling-a-Disabled-Spec)
+  * [Update the Spellbook](Updating-the-Spellbook)
 * [Core Tools Everyone Should Know](Core-Tools-Everyone-Should-Know)
-* [Enabling a Spec](Enabling-a-Disabled-Spec)
-* [Updating the Spellbook](Updating-the-Spellbook)
 * [Types of Combat Log Events](Combat-Log-Events)
 * Tools & Features
   * [APL Checker](APLCheck)
