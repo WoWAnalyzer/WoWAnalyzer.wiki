@@ -4,7 +4,8 @@
   * [Enable a Spec](Enabling-a-Disabled-Spec)
   * [Update the Spellbook](Updating-the-Spellbook)
   * [Use Core Tools for Custom Analysis](Core-Tools-Everyone-Should-Know)
-* [Types of Combat Log Events](Combat-Log-Events)
+* Reference
+  * [Types of Combat Log Events](Combat-Log-Events)
 * Tools & Features
   * [APL Checker](APLCheck)
 * Meta
