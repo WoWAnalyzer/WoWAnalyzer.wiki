@@ -10,21 +10,21 @@ If you have any questions the WoWAnalyzer Discord is the place to ask: https://w
 
 Contributing to WoWA involves writing or editing code for the project. If you've never coded before, don't let that stop you! We have several long-time contributors that got their start coding on WoWA!
 
-### Setting up a local environment
-
-Your first step is going to be setting up a local development environment.
-
-Detailed information can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md]]. It's a one-time thing and pretty quick.
-
 If you've never coded in JS/TS before and aren't sure what editor to use, [VS Code](https://code.visualstudio.com/) is easy to set up and works well.
 
-### Getting Started
+### 1) Set up your local environment
 
-The first thing to do is to make sure that your spec is enabled. If you can't load analysis for it, it is probably disabled. [[Follow these instructions|Enabling-a-Disabled-Spec]] to enable a spec.
+First, set up a local development environment. Detailed information can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md]]. It's a one-time thing and pretty quick.
 
-After that, you'll want to [[Update the Spellbook|Updating-the-Spellbook]] for your spec to make sure that all the core analysis works.
+### 2) Enable the Spec
 
-Then you can start adding custom analysis and new features. You should take a look at the [[core tools|Core-Tools-Everyone-Should-Know]] to help make that happen.
+Make sure the spec you want to work on is enabled. If you can't load analysis for it, it is probably disabled. [[Follow these instructions|Enabling-a-Disabled-Spec]] to enable a spec.
+
+### 3) Update the Spellbook
+After the spec is enabled, [[Update the Spellbook|Updating-the-Spellbook]] for your spec to make sure that all the core analysis works.
+
+### 4) Add Custom Analysis
+When the core analysis works, you can add custom analysis and new features. See the [[core tools|Core-Tools-Everyone-Should-Know]] more details.
 
 # Editing
 
