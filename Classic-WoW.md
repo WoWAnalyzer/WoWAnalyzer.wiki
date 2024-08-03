@@ -26,8 +26,6 @@ This repo has Guide [template specs][3] for Classic. To add a spec:
 - Add spells to `Abilities.ts`.
 - Add the new spec to `src\parser\index.ts`.
 
-[**Spec Example ->**](Spec-Example)
-
 ### Update
 
 After the initial spec is added, it may need adjusting. To improve a spec use the [Debugging View][5]
