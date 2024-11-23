@@ -4,7 +4,6 @@
 These are things that you'll run into frequently, and almost every spec will use.
 
 - [`Analyzer`](#Analyzer)
-- [`EventOrderNormalizer`](#EventOrderNormalizer)
 - [`EventLinkNormalizer`](#EventLinkNormalizer)
 - [`Channeling`](#Channeling)
 - [Frontmatter](#Frontmatter)
@@ -130,59 +129,10 @@ export default class KegSmash extends Analyzer.withDependencies(deps) {
 
 There are a few specs that are maintained by core maintainers and (usually) track the best practices for new development.
 
-- [Havoc & Vengeance Demon Hunter](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/demonhunter)
-- [Brewmaster Monk](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/monk/brewmaster)
-- [Restoration Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/druid/restoration)
-- [Feral Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/dragonflight/src/analysis/retail/druid/feral)
-
-# `EventOrderNormalizer`
-
-A common problem with analysis is that events might be logged in inconsistent orders: you might be dealing with a buff that is consumed by a cast, and sometimes the sequence is `removebuff` then `cast` and other times it is `cast` then `removebuff`. This can make analysis really annoying and tedious.
-
-`EventOrderNormalizer` is a tool to put events in a consistent order so that the rest of your analysis is easier to do. Let's look at an example:
-
-```ts
-// BlindsideEventOrderNormalizer.ts
-import EventOrderNormalizer, { EventOrder } from 'parser/core/EventOrderNormalizer';
-import { Options } from 'parser/core/Analyzer';
-import { EventType } from 'parser/core/Events';
-import SPELLS from 'common/SPELLS/rogue';
-
-// 1 - define your EventOrders
-const EVENT_ORDERS: EventOrder[] = [
-  {
-    beforeEventId: SPELLS.MUTILATE_OFFHAND.id,
-    beforeEventType: EventType.Cast,
-    afterEventId: SPELLS.MUTILATE.id,
-    afterEventType: EventType.Cast,
-    bufferMs: 50,
-  },
-  {
-    beforeEventId: SPELLS.MUTILATE.id,
-    beforeEventType: EventType.Cast,
-    afterEventId: SPELLS.BLINDSIDE_BUFF.id,
-    afterEventType: EventType.ApplyBuff,
-    bufferMs: 50,
-    anyTarget: true,
-    updateTimestamp: true,
-  },
-];
-
-// 2 - extend EventOrderNormalizer
-export default class BlindsideEventOrderNormalizer extends EventOrderNormalizer {
-  constructor(options: Options) {
-    // 3 - pass your EventOrders to the `super` call
-    super(options, EVENT_ORDERS);
-  }
-}
-```
-
-To use `EventOrderNormalizer`:
-
-1. Define a list of `EventOrder` objects that state which event you want to happen first (`beforeEventId` / `beforeEventType`) and which you want to happen second (`afterEventId` / `afterEventType`)
-2. Define a class extending `EventOrderNormalizer`
-3. Pass your `EventOrder`s to the call to `super`, along with the normalizer options.
-4. Add your class to the spec's `CombatLogParser`
+- [Havoc & Vengeance Demon Hunter](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/demonhunter)
+- [Brewmaster Monk](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/monk/brewmaster)
+- [Restoration Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/druid/restoration)
+- [Feral Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/druid/feral)
 
 # `EventLinkNormalizer`
 
