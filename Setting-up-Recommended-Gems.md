@@ -6,7 +6,7 @@ In the Preparation section there are indicators of:
 * Potion usage
 * Food usage
 
-While each item supported in that section has their own way of working this document will focus on the setting up Recommended Gems.
+While each item supported in that section has their own way of working this document will focus on the setting up of Recommended Gems.
 
 # What are Recommended Gems?
 Gems that the Analysis Writer deems to be the optimal gems to be used for the spec.
