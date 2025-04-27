@@ -41,7 +41,7 @@ Notice using the `gems` constant allows for this statement to be easily read as 
     recommendedGems={RECOMMENDED_GEMS}
   />`
 
-## Now that 'recommendedGems' is setup what does that look like in the UI?
+## Now that `recommendedGems` is setup what does that look like in the UI?
 ![image](https://github.com/user-attachments/assets/f19a709f-6432-4323-91a0-ddcfd5d0345f)
 
 Since we setup Elusive Blasphemite and Deadly Emerald, you'll notice that this particular player has 2 perfect marked gear as the gem sockets are fully set with recommend gems on the Neck and Finger 1 slots.  The Finger 2 on the other hand is green as while the slot does not have the recommend gems all slots are filled with max quality gems.
