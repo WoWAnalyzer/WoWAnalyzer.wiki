@@ -46,4 +46,4 @@ Notice using the `gems` constant allows for this statement to be easily read as 
 
 Since we setup Elusive Blasphemite and Deadly Emerald, you'll notice that this particular player has 2 perfect marked gear as the gem sockets are fully set with recommend gems on the Neck and Finger 1 slots.  The Finger 2 on the other hand is green as while the slot does not have the recommend gems all slots are filled with max quality gems.
 
-Congratulations you can now setup `reommendedGems`.  The other recommended variables do work similar but, I would recommend looking at their implementation to see what they specifically take.
+Congratulations you can now setup 'recommendedGems'.  The other recommended variables do work similar but, I would recommend looking at their implementation to see what they specifically take.
