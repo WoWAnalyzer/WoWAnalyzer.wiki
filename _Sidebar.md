@@ -7,7 +7,7 @@
 * [[Classic WoW]]
 * Reference
   * [[Combat Log Events]]
-  * [[Recommended Gems]]
+  * [[Setting up Recommended Gems]]
 * Tools & Features
   * [APL Checker](APLCheck)
 * Meta
