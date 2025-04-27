@@ -11,7 +11,7 @@ While each item supported in that section has their own way of working this docu
 # What are Recommended Gems?
 Gems that the Analysis Writer deems to be the optimal gems to be used for the spec.
 
-#Is this supported in Classic?
+# Does this feature support Classic?
 At the current time the Gem section is only supported for retail.
 
 # Why would you want to mark them?
