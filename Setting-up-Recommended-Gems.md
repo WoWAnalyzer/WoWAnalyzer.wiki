@@ -21,7 +21,7 @@ A piece of gear fully gemmed with a recommended gem of the highest quality will 
 Perfect (blue) becomes unattainable.  Good will be the highest available. (Fully gemmed with highest quality gem.)
 
 # How do you setup Recommended gems?
-Under src/analysis/retail/<class>/<spec>/Guide.tsx if you are providing the PrepartionSection you will have:
+Under src/analysis/retail/{class}/{spec}/Guide.tsx if you are providing the PrepartionSection you will have:
 `<PreparationSection />`
 This section can take several properties.  For this document will focus on the `recommendedGems` property.
 ## What is `recommendGems` and what does the variable take?
@@ -46,4 +46,4 @@ Notice using the `gems` constant allows for this statement to be easily read as 
 
 Since we setup Elusive Blasphemite and Deadly Emerald, you'll notice that this particular player has 2 perfect marked gear as the gem sockets are fully set with recommend gems on the Neck and Finger 1 slots.  The Finger 2 on the other hand is green as while the slot does not have the recommend gems all slots are filled with max quality gems.
 
-Congratulations you can now setup `reommendedGems`.  The other recommended variables do work similar but, I would recommend looking at there implementation to see what they specifically take.
+Congratulations you can now setup `reommendedGems`.  The other recommended variables do work similar but, I would recommend looking at their implementation to see what they specifically take.
