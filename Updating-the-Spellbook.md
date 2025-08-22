@@ -77,7 +77,7 @@ The definition for Mana Tea looks like this:
 
 This defines a spell that is *conditional* (the `enabled` property is only true if you have the Mana Tea talent), has no cooldown, and has a hasted GCD that starts at 1.5 seconds.
 
-Mana Tea is also a *channeled spell*, so there is an extra bit of setup needed. In the core `Channeling` module, there is an entra for Mana Tea:
+Mana Tea is also a *channeled spell*, so there is an extra bit of setup needed. In the core `Channeling` module, there is an entry for Mana Tea:
 
 ```ts
 buffChannelSpec(SPELLS.MANA_TEA_CAST.id)
@@ -87,9 +87,7 @@ which tells the WoWA core that this is a channel that logs as a buff. This infor
 
 # Classic WoW
 
-While Retail WoW has access to the `hasTalent` helper to check if a player knows a talent, there is no such helper for Classic WoW. The reason for this is that **Classic WoW does not log information about selected talents!** The only info we get is how many points are spent in each tree.
-
-This means that Classic specs will generally enable every ability that you *could* know, even if we can't be certain that you have it talented.
+Retail WoW has access to the `hasTalent` helper to check if a player knows a talent. In Classic WoW, use `hasClassicTalent` instead. Note that pre-MoP no talent information was available, so we just assumed that commonly-selected talents were taken.
 
 # On Use Items
 
