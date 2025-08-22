@@ -10,6 +10,7 @@
   * [[Setting up Recommended Gems]]
 * Tools & Features
   * [APL Checker](APLCheck)
+  * [Abilities Generator (WIP)](Spell-List-Generator)
 * Meta
   * [About the programming language](About-the-programming-language)
   * [Style Guide](Style-guide)
