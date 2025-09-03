@@ -26,14 +26,14 @@ This repo has Guide [template specs][3] for Classic. To add a spec:
 - Copy the appropriate [template spec folder][3] to the [class folder][4] you are adding.
 - Rename the folder to the spec name.
 - Go through each file in the template folder and make updates as indicated.
-- Add spells to `Abilities.ts`.
+- Add spells to `Abilities.ts` (if manually entering spells).
 - Add the new spec to `src\parser\index.ts`.
 
 ### Update
 
 After the initial spec is added, update it so the Core Analysis works by using the [Debugging View][5].
 
-- Add missing spells to `Abilities.ts`
+- Add missing spells to `Abilities.ts` (if manually entering spells)
 - Investigate Cooldown and GCD errors
 
 [**More info on GCD Errors ->**](GCD-Errors)
