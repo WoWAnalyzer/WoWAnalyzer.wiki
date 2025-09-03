@@ -17,7 +17,7 @@ Before adding or updating a spec, make sure the [class spells][2] are up to date
 ## Specs
 
 Classic WoW has "traditional" specs like Retail (as of Cataclysm).  
-As of MoP, the spells are accessible in the Classic logs using `hasClassicTalent`
+As of MoP, the talents are accessible in the Classic logs using `hasClassicTalent`
 
 ### Add
 
