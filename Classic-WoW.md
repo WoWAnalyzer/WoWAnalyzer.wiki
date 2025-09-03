@@ -12,6 +12,8 @@ Follow the instructions in this [repo's README][1] to clone and install the repo
 
 Before adding or updating a spec, make sure the [class spells][2] are up to date. To create a new class file, copy an existing file and follow the instructions in the file to update it.
 
+**NEW FEATURE** - Use the [Abilities Generator](https://github.com/WoWAnalyzer/WoWAnalyzer/wiki/Abilities-Generator-(WIP)) in place of manually updating all the spells.
+
 ## Specs
 
 Classic WoW has "traditional" specs like Retail (as of Cataclysm).  
