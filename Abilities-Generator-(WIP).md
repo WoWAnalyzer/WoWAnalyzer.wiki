@@ -150,8 +150,3 @@ export const Abilities = genAbilities({
 ```
 
 The `overrides` object has spell ID keys and function values (always). The function receives two params: the value of `selectedCombatant`, and the generated `SpellbookAbility` (not the raw spell data).
-
-## Notes / Known TODOs
-
-- [x] MoP talents are marked as disabled if the talent isn't present in the `combatantinfo` event
-- [ ] charge/cooldown-changing effects aren't processed yet (even if statically known, like the Warrior talent that gives Charge 2 charges)
