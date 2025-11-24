@@ -146,11 +146,9 @@ import { Options } from 'parser/core/Analyzer';
 import EventLinkNormalizer, { EventLink } from 'parser/core/EventLinkNormalizer';
 import { EventType } from 'parser/core/Events';
 
-export const BOF_DAMAGE = 'bof-target';
-// 1 - define `EventLink`s
-const links: EventLink[] = [
-  {
-    linkRelation: BOF_DAMAGE,
+export const { normalizer: BreathOfFireTargetNormalizer, linkHelper: BreathOfFireTargets } = 
+  EventLinkNormalizer.build({
+    linkRelation: 'bof-damage',
     linkingEventType: EventType.Cast,
     linkingEventId: talents.BREATH_OF_FIRE_TALENT.id,
     referencedEventType: EventType.Damage,
@@ -158,16 +156,7 @@ const links: EventLink[] = [
     anyTarget: true,
     anySource: false,
     forwardBufferMs: 100,
-  },
-];
-
-// 2 - extend `EventLinkNormalizer`
-export default class BreathOfFireDebuffTargetNormalizer extends EventLinkNormalizer {
-  constructor(options: Options) {
-    // 3 - pass your `EventLink`s to the `super` call
-    super(options, links);
-  }
-}
+  });
 ```
 To use `EventLinkNormalizer`:
 
@@ -175,21 +164,20 @@ To use `EventLinkNormalizer`:
 2. Define a class that extends `EventLinkNormalizer`
 3. Pass your `EventLink`s to the `super` call, along with the normalizer options.
 4. Add your class to the spec's `CombatLogParser`
-5. Use the `GetRelatedEvents` function to retrieve events from the link.
+5. Use the `linkHelper` to retrieve events from the link (or use the internals directly with `GetRelatedEvents`).
 
-## Using a Link - `GetRelatedEvents`
+## Using a Link - `linkHelper`
 
-To use the link in an `Analyzer`, you can use the `GetRelatedEvents` helper function:
+To use the link in an `Analyzer`, you can use the generated helper:
 
 ```ts
-import { BOF_DAMAGE } from '../normalizers/BreathOfFireDebuffTargetNormalizer';
-import { GetRelatedEvents } from 'parser/core/EventLinkNormalizer';
+import { BreathOfFireTargets } from '../normalizers/BreathOfFireTargetNormalizer';
 
 // ...
 
 class MyAnalyzer extends Analyzer {
   private onBoFCast(event: CastEvent) {
-    const damage = GetRelatedEvents(event, BOF_DAMAGE);
+    const damage = BreathOfFireTargets.get(event); // returns DamageEvent[]
     // do something with the damage events
   }
 }
@@ -197,21 +185,21 @@ class MyAnalyzer extends Analyzer {
 
 ## Defining `EventLink`s
 
-While `EventOrder`s are conceptually simple, `EventLink`s are a bit more complex. Every link has two parts:
+Every link has two parts:
 
 - One *linking* or *trigger* event, which defines the start of a link.
 - One **or more** *referenced* or *related* event, which defines what gets connected to the *linking* event.
 
 This means that `EventLink`s support *one-to-one* and *one-to-many* but not *many-to-many* relationships.
 
-The `GetRelatedEvent` helper takes a *linking* event and retrieves all *related* events that have a specific `linkRelation`.
+The helper takes a *linking* event (example: Breath of Fire `cast` event) and retrieves all *related* events that have a specific `linkRelation` (example: Breath of Fire `damage` events).
 
 You can read the source for the `EventLink` type to see all of the options. Some common ones are:
 
 - `anyTarget`: many AoE spells don't have a target. You need to set `anyTarget: true` to allow it to match an untargeted spell with a targeted damage event.
 - `forwardBufferMs` / `backwardBufferMs`: how far in the future or the past to look for matches. If you don't know a good number, 50-100ms is a safe bet.
 - `maximumLinks`: the maximum number of *referenced* events to attach to the *linking* event with this definition.
-- `reverseLinkRelation`: defines a second relation ID that can be used to go backward (ex: if you link from a cast to damage, then this allows you to also go from the damage to the cast)
+- `reverseLinkRelation`: defines a second relation ID that can be used to go backward (ex: if you link from a cast to damage, then this allows you to also go from the damage to the cast). If this is specified, the helper object also has a `.reverse` field to use it.
 
 ## Common Uses
 
