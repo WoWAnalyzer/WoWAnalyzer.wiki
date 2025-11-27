@@ -2,8 +2,9 @@ During the transition from one expansion to the next, many specs are disabled du
 
 # Part 1: Enabling the Spec
 
-1. Remove the `exclude` lines for your spec & class from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/tsconfig.json)
-2. Remove the `files` line for your spec from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/tsconfig.json)
+1. Remove the `exclude` lines for your spec & class from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/midnight/tsconfig.json)
+2. Remove the `files` line for your spec from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/midnight/tsconfig.json)
+3. Remove the exlusion from `eslint.config.ts` (if present)
 3. Uncomment the `CHANGELOG` import in your spec's `CONFIG` file and update the `changelog` key to use it.
 4. Uncomment the `parser` key in your spec's `CONFIG` file.
 
@@ -81,7 +82,7 @@ This is very similar to the previous, except that the old `SPELLS` entry will st
 2. Replace uses of `SPELLS.MY_SPELL` with `talents.MY_SPELL_TALENT` (or `talents.MY_SPELL_SPEC_TALENT`).
 3. Replace uses of `hasTierSet`, `hasLegendary`, `hasConduit`, and `conduitRankBySpellID` with `hasTalent` / `getTalentRank`.
 
-## Handling Tier Sets, Legendaries, Conduits, etc that have been removed
+## Handling Talents, Tier Sets, Legendaries, Conduits, etc that have been removed
 
 1. Delete the file.
 
