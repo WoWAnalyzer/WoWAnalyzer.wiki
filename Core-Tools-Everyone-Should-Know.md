@@ -242,10 +242,7 @@ If you're adding support for a new channeled spell, this should be your first pl
 
 # Frontmatter
 
-"Frontmatter" is a catch-all term for the stuff that is shown first when you view a spec's analysis. There are two common types of frontmatter currently used in WoWA:
-
-- The `Guide`
-- The `Checklist`
+"Frontmatter" is a catch-all term for the stuff that is shown first when you view a spec's analysis. This is the material shown on the "Overview" tab of the analysis page.
 
 If you are turning on a spec for the first time (or the first time in a while), you should probably start by using the `FoundationGuide` template to turn on the guide frontmatter (see below).
 
@@ -273,19 +270,6 @@ export default class CombatLogParser {
 }
 ```
 
-and configured in the spec `CONFIG`:
-
-```ts
-const config: Config = {
-  // ...
-  pages: {
-    overview: {
-      frontmatterType: 'guide', // or 'checklist'
-    },
-  },
-};
-```
-
 ### The Foundation Guide
 
 The foundation guide is a plug-and-play starter that runs off of the core ability/cooldown analyzers. To turn it on for a spec, just import it in the `CombatLogParser` and set it to be the `guide`:
@@ -298,17 +282,6 @@ export default class CombatLogParser {
   static guide = FoundationGuide;
 }
 ```
-
-## The Checklist
-
-In general, you don't need to do any setup for a Checklist. It's already set up for every spec.
-
-A Checklist has two parts: 
-
-1. the `Module` that collects information from the `Analyzers` for your spec, and
-2. the `Component` that displays the collected information.
-
-If the spec you're working on still has Checklist support, you can find these in the `Checklist` folder.
 
 # Debugging Views
 
@@ -357,7 +330,7 @@ These are tools that you usually won't need to interact with, but it is useful t
 
 ## Custom `Normalizer`s
 
-Both `EventLinkNormalizer` and `EventOrderNormalizer` are what are called *normalizers:* they run before all `Analyzer`s and can modify the event list.
+`EventLinkNormalizer` is a *normalizer.* `Normalizer`s run before all `Analyzer`s and can modify the event list.
 
 To implement a custom `Normalizer`, just extend the class and implement the `normalize` method:
 
@@ -370,7 +343,7 @@ export default class MyNormalizer extends Normalizer {
 }
 ```
 
-With the advent of `EventLinkNormalizer` and `EventOrderNormalizer`, custom normalizers are a solution for exceptionally odd spells like Cloudburst Totem or invisible resets like Kill Command.
+With the advent of `EventLinkNormalizer`, custom normalizers are a solution for exceptionally odd spells like Cloudburst Totem or invisible resets like Kill Command.
 
 ## Loading Extra Data
 
