@@ -12,5 +12,4 @@
   * [APL Checker](APLCheck)
   * [[Abilities Generator (WIP)]]
 * Meta
-  * [About the programming language](About-the-programming-language)
-  * [Style Guide](Style-guide)
+  * [About the programming language](About-the-programming-language)]
