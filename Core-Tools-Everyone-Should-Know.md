@@ -208,6 +208,26 @@ You can read the source for the `EventLink` type to see all of the options. Some
 - Connecting a proc to the ability that consumes it
 - Connecting a proc to the ability that triggered it
 
+## More Complex Cases / Multiple Links
+
+If you need to add many links for an ability or are dealing with a more complex setup, extend `EventLinkNormalizer` directly:
+
+```tsx
+const links: EventLink[] = [
+  // ...
+  // ...
+  // ...
+];
+
+export default ExampleLinkNormalizer extends EventLinkNormalizer {
+  constructor(options: Options) {
+    super(options, links);
+  }
+
+  // ...
+}
+```
+
 # Channeling
 
 While most spells can be simply defined in the `Abilities` module of your spec, *channeled* spells require special handling. These usually log in one of two ways:
