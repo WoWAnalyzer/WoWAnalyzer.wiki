@@ -4,7 +4,7 @@ During the transition from one expansion to the next, many specs are disabled du
 
 1. Remove the `exclude` lines for your spec & class from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/midnight/tsconfig.json)
 2. Remove the `files` line for your spec from [`tsconfig.json`](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/midnight/tsconfig.json)
-3. Remove the exlusion from `eslint.config.ts` (if present)
+3. Remove the exclusion from `eslint.config.ts` (if present)
 3. Uncomment the `CHANGELOG` import in your spec's `CONFIG` file and update the `changelog` key to use it.
 4. Uncomment the `parser` key in your spec's `CONFIG` file.
 
