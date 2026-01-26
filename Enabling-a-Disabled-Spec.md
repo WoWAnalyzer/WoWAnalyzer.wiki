@@ -44,13 +44,17 @@ export default {
 
 This will cause your local copy of WoWA to begin to parse and run code for the spec. However, it is likely to throw many, many errors about missing or invalid talent `import`s. These `import`s either need to be fixed (if the spell still exists and functions the same) or deleted (if the spell is no longer in the game, or now does something different).
 
+You can get a list of errors using `pnpm run typecheck` in the terminal.
+
 # Part 2: Cleaning Up the Old Stuff
 
-If you load the site locally (typically http://localhost:3000/), you'll have a list of errors to handle. 
+If you load the site locally (typically http://localhost:3000/), your spec may fail to load.
 
 Before getting in too deep, it should be made clear that **deleting things is perfectly okay!** Old legendary that isn't brought forward? **Delete.** Spell that got changes in the new expansion? **Delete.** Analysis that only exists for an old rotation? **Delete.** Just can't deal with 300 errors from that one giant analyzer right now? **Delete.** We use `git` for a reason. Anything that you delete can be retrieved---and if you're not sure how to do that, you can always ask for help in the Discord!
 
-With that out of the way, you're typically going to need to handle two different kinds of changes:
+Using `pnpm run typecheck` to check all of the project files for type errors is usually a good first step here. The most common problem when enabling a disabled spec is referencing a talent that has been removed, which will usually be caught by the type checker.
+
+You're typically going to need to handle two different kinds of changes:
 
 ## Handling Spells that are now Talents
 
