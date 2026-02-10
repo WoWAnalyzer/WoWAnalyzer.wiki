@@ -103,7 +103,7 @@ export default class CombatLogParser {
 
 ## Dependencies
 
-It is also possible to have your analysis depend on another module. To do that, you set up a `dependencies` object. The required modules will be injected into your class when the analysis is being run. For example, if we wanted out `KegSmash` analyzer to depend on the output of the `StormstoutsLastKeg` analyzer, we would do:
+It is also possible to have your analysis depend on another module. To do that, you set up a `dependencies` object. The required modules will be injected into your class when the analysis is being run. For example, if we wanted our `KegSmash` analyzer to depend on the output of the `StormstoutsLastKeg` analyzer, we would do:
 
 ```ts
 // 1 - add the import
