@@ -1,6 +1,6 @@
 * [[Home]]
 * Getting Started
-  * [Set up your local environment](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md)
+  * [Set up your local environment](https://github.com/WoWAnalyzer/WoWAnalyzer/blob/midnight/README.md)
   * [Enable a Spec](Enabling-a-Disabled-Spec)
   * [Update the Spellbook](Updating-the-Spellbook)
   * [Use Core Tools for Custom Analysis](Core-Tools-Everyone-Should-Know)

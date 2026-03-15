@@ -129,10 +129,10 @@ export default class KegSmash extends Analyzer.withDependencies(deps) {
 
 There are a few specs that are maintained by core maintainers and (usually) track the best practices for new development.
 
-- [Havoc & Vengeance Demon Hunter](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/demonhunter)
-- [Brewmaster Monk](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/monk/brewmaster)
-- [Restoration Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/druid/restoration)
-- [Feral Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/retail/druid/feral)
+- [Havoc & Vengeance Demon Hunter](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/analysis/retail/demonhunter)
+- [Brewmaster Monk](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/analysis/retail/monk/brewmaster)
+- [Restoration Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/analysis/retail/druid/restoration)
+- [Feral Druid](https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/analysis/retail/druid/feral)
 
 # `EventLinkNormalizer`
 

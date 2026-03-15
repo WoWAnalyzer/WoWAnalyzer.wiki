@@ -14,7 +14,7 @@ If you've never coded in JS/TS before and aren't sure what editor to use, [VS Co
 
 ### 1) Set up your local environment
 
-First, set up a local development environment. Detailed information can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md]]. It's a one-time thing and pretty quick.
+First, set up a local development environment. Detailed information can be found [[here|https://github.com/WoWAnalyzer/WoWAnalyzer/blob/midnight/README.md]]. It's a one-time thing and pretty quick.
 
 ### 2) Enable the Spec
 
@@ -61,7 +61,7 @@ Remember to update the changelog if the changes made will be noticed by users.
 
 We work on this project on a voluntary basis with busy schedules. Some days we have a lot of time available to work on it, other days we are very limited. This can lead to slower PR review times, so please bear with us. Our goal is to respond to small PRs within 24 hours, and anything else within 48 hours. Large or complex PRs may take longer to be reviewed as we wish to be thorough. We strive to never leave an action required on our end for more than 7 days. If you haven't heard anything by then, feel free to ping us as you deem appropriate.
 
-If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS](/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/src/CONTRIBUTORS.ts) file.
+If you're curious what GitHub name links to who on Discord see the [CONTRIBUTORS](/WoWAnalyzer/WoWAnalyzer/blob/midnight/src/CONTRIBUTORS.ts) file.
 
 <table align="center">
   <tr>

@@ -43,9 +43,9 @@ After the initial spec is added, update it so the Core Analysis works by using t
 Guides are the new standard for Classic WoW going forward. Use the Foundation Guide templates when adding or updating a spec. For general information on the "Guide" format, see the comments section of the [Guide Module][6].
 
 
-[1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/the-war-within/README.md
-[2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/common/SPELLS/classic
-[3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/classic/_templates
-[4]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/analysis/classic
+[1]: https://github.com/WoWAnalyzer/WoWAnalyzer/blob/midnight/README.md
+[2]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/common/SPELLS/classic
+[3]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/analysis/classic/_templates
+[4]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/analysis/classic
 [5]: https://github.com/WoWAnalyzer/WoWAnalyzer/wiki/Core-Tools-Everyone-Should-Know#debugging-views
-[6]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/the-war-within/src/interface/guide/index.tsx
+[6]: https://github.com/WoWAnalyzer/WoWAnalyzer/tree/midnight/src/interface/guide/index.tsx
